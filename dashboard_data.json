@@ -1,26 +1,26 @@
 {
-  "ultima_atualizacao": "20-11-2026 20:05:32",
+  "ultima_atualizacao": "23-11-2026 11:39:36",
   "seniores": {
     "proximo_jogo": {
       "casa": "Rio de Mouro",
-      "fora": "OS Bucelenses",
-      "data": "22/11/2026",
-      "hora": "14:30",
+      "fora": "União dos Santos",
+      "data": "29/11/2026",
+      "hora": "15:00",
       "arbitro": "GONCALO BRAS",
       "assistentes": [
         "DUARTE MIRANDA",
         "JEFFERSON ARAUJO"
       ],
-      "estadio": "COMPLEXO DESPORTIVO DE RIO DE MOURO"
+      "estadio": "CAMPO DR. RAUL NEVES (RELVADO SINTÉTICO) - ALGUEIRAO"
     },
     "proxima_jornada": {
-      "casa": "Rio de Mouro",
-      "fora": "União dos Santos",
-      "data": "29/11/2026",
+      "casa": "CD Belas",
+      "fora": "Rio de Mouro",
+      "data": "13/12/2026",
       "hora": "15:00"
     },
     "proximo_adversario": {
-      "nome": "OS Bucelenses",
+      "nome": "União dos Santos",
       "castigados": 2
     },
     "cartoes": {
@@ -428,64 +428,64 @@
   },
   "dashboard": {
     "adversario": {
-      "nome": "OS Bucelenses",
-      "posicao": "-",
-      "pontos": "-",
-      "jogos": "-",
-      "vitorias": "-",
-      "empates": "-",
-      "derrotas": "-",
-      "gm": "-",
-      "gs": "-",
-      "dg": "-",
-      "slug": "os-bucelenses",
-      "id": "3965",
-      "url": "https://www.zerozero.pt/equipa/os-bucelenses/3965/jogos",
+      "nome": "União dos Santos",
+      "posicao": 6,
+      "pontos": 12,
+      "jogos": 8,
+      "vitorias": 3,
+      "empates": 3,
+      "derrotas": 2,
+      "gm": 9,
+      "gs": 11,
+      "dg": "-2",
+      "slug": "uniao-dos-santos",
+      "id": "217690",
+      "url": "https://www.zerozero.pt/equipa/uniao-dos-santos/217690/jogos",
       "ultimos_resultados": [
         {
-          "estado": "V",
+          "estado": "E",
           "data": "2026-11-15",
           "hora": "15:00",
           "local": "(C)",
-          "adversario": "Santa Iria",
-          "resultado": "3-2",
-          "texto": "OS Bucelenses 3-2 Santa Iria"
+          "adversario": "Agualva",
+          "resultado": "2-2",
+          "texto": "União dos Santos 2-2 Agualva"
         },
         {
           "estado": "D",
           "data": "2026-11-08",
-          "hora": "15:00",
+          "hora": "18:15",
           "local": "(F)",
-          "adversario": "Coutada",
-          "resultado": "2-1",
-          "texto": "Coutada 2-1 OS Bucelenses"
+          "adversario": "1º Dezembro C",
+          "resultado": "2-0",
+          "texto": "1º Dezembro C 2-0 União dos Santos"
         },
         {
-          "estado": "V",
+          "estado": "E",
           "data": "2026-11-01",
           "hora": "15:00",
           "local": "(C)",
-          "adversario": "Jerumelo",
-          "resultado": "1-0",
-          "texto": "OS Bucelenses 1-0 Jerumelo"
+          "adversario": "SRD Negrais",
+          "resultado": "0-0",
+          "texto": "União dos Santos 0-0 SRD Negrais"
         },
         {
-          "estado": "D",
+          "estado": "E",
           "data": "2026-10-25",
           "hora": "15:00",
           "local": "(F)",
-          "adversario": "Ponte Frielas",
-          "resultado": "2-1",
-          "texto": "Ponte Frielas 2-1 OS Bucelenses"
+          "adversario": "Real SC B",
+          "resultado": "1-1",
+          "texto": "Real SC B 1-1 União dos Santos"
         },
         {
-          "estado": "D",
-          "data": "2026-10-18",
+          "estado": "V",
+          "data": "2026-10-11",
           "hora": "15:00",
-          "local": "(C)",
-          "adversario": "MTBA",
-          "resultado": "2-4",
-          "texto": "OS Bucelenses 2-4 MTBA"
+          "local": "(F)",
+          "adversario": "Vila Verde",
+          "resultado": "0-2",
+          "texto": "Vila Verde 0-2 União dos Santos"
         }
       ],
       "indisponiveis": []
@@ -503,10 +503,10 @@
     "dg": "+6"
   },
   "forma": [
-    "E",
     "V",
     "V",
     "V",
-    "V"
+    "V",
+    "D"
   ]
 }
