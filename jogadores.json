@@ -7,7 +7,7 @@
         "media_golos": "0.18",
         "titular": "10",
         "suplente": "1",
-        "minutos": "869",
+        "minutos": "898",
         "amarelos": "2",
         "assistencias": "-",
         "vermelhos": "-"
@@ -20,7 +20,7 @@
         "media_golos": "0.18",
         "titular": "8",
         "suplente": "3",
-        "minutos": "770",
+        "minutos": "799",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "-"
@@ -33,7 +33,7 @@
         "media_golos": "0.10",
         "titular": "9",
         "suplente": "1",
-        "minutos": "843",
+        "minutos": "855",
         "amarelos": "3",
         "assistencias": "-",
         "vermelhos": "1"
@@ -59,7 +59,7 @@
         "media_golos": "0.50",
         "titular": "9",
         "suplente": "1",
-        "minutos": "768",
+        "minutos": "797",
         "amarelos": "4",
         "assistencias": "-",
         "vermelhos": "-"
@@ -72,7 +72,7 @@
         "media_golos": "0.10",
         "titular": "9",
         "suplente": "1",
-        "minutos": "764",
+        "minutos": "794",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "-"
@@ -124,7 +124,7 @@
         "media_golos": "0.00",
         "titular": "6",
         "suplente": "2",
-        "minutos": "515",
+        "minutos": "545",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "-"
@@ -137,7 +137,7 @@
         "media_golos": "0.00",
         "titular": "5",
         "suplente": "3",
-        "minutos": "456",
+        "minutos": "486",
         "amarelos": "4",
         "assistencias": "-",
         "vermelhos": "-"
@@ -176,7 +176,7 @@
         "media_golos": "1.00",
         "titular": "3",
         "suplente": "3",
-        "minutos": "340",
+        "minutos": "339",
         "amarelos": "4",
         "assistencias": "-",
         "vermelhos": "-"
@@ -189,7 +189,7 @@
         "media_golos": "0.33",
         "titular": "1",
         "suplente": "5",
-        "minutos": "196",
+        "minutos": "227",
         "amarelos": "-",
         "assistencias": "-",
         "vermelhos": "-"
@@ -228,7 +228,7 @@
         "media_golos": "0.00",
         "titular": "2",
         "suplente": "3",
-        "minutos": "168",
+        "minutos": "169",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "1"
@@ -247,19 +247,6 @@
         "vermelhos": "-"
     },
     {
-        "nome": "Henrique Martins",
-        "posicao": "Avançado",
-        "jogos": "4",
-        "golos": "0",
-        "media_golos": "0.00",
-        "titular": "1",
-        "suplente": "3",
-        "minutos": "158",
-        "amarelos": "2",
-        "assistencias": "-",
-        "vermelhos": "-"
-    },
-    {
         "nome": "Guilherme Azevedo",
         "posicao": "Avançado",
         "jogos": "4",
@@ -267,8 +254,21 @@
         "media_golos": "0.00",
         "titular": "1",
         "suplente": "3",
-        "minutos": "142",
+        "minutos": "172",
         "amarelos": "-",
+        "assistencias": "-",
+        "vermelhos": "-"
+    },
+    {
+        "nome": "Henrique Martins",
+        "posicao": "Avançado",
+        "jogos": "4",
+        "golos": "0",
+        "media_golos": "0.00",
+        "titular": "1",
+        "suplente": "3",
+        "minutos": "159",
+        "amarelos": "2",
         "assistencias": "-",
         "vermelhos": "-"
     },
@@ -280,7 +280,7 @@
         "media_golos": "0.00",
         "titular": "1",
         "suplente": "2",
-        "minutos": "87",
+        "minutos": "88",
         "amarelos": "-",
         "assistencias": "-",
         "vermelhos": "-"
@@ -293,7 +293,7 @@
         "media_golos": "0.00",
         "titular": "2",
         "suplente": "-",
-        "minutos": "180",
+        "minutos": "210",
         "amarelos": "-",
         "assistencias": "-",
         "vermelhos": "-"
@@ -306,7 +306,7 @@
         "media_golos": "0.00",
         "titular": "1",
         "suplente": "1",
-        "minutos": "112",
+        "minutos": "142",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "-"

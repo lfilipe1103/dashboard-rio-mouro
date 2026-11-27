@@ -33,11 +33,6 @@
             "hora": "18:15"
         },
         {
-            "casa": "Real SC B",
-            "fora": "SRD Negrais",
-            "hora": "15:00"
-        },
-        {
             "casa": "Vila Verde",
             "fora": "Agualva",
             "hora": "15:00"
@@ -61,6 +56,11 @@
             "casa": "Sintrense B",
             "fora": "Arsenal 72",
             "hora": "15:00"
+        },
+        {
+            "casa": "Real SC B",
+            "fora": "SRD Negrais",
+            "hora": "18:30"
         }
     ]
 }
