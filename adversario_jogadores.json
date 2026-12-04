@@ -2,38 +2,38 @@
     "adversario": "CD Belas",
     "id": "10219",
     "slug": "cd-belas",
-    "total_jogadores": 33,
-    "perfil_equipa": "Equipa Equilibrada",
+    "total_jogadores": 35,
+    "perfil_equipa": "Dependente do Melhor Marcador",
     "setor_forte": "Defesa",
     "setor_fraco": "Guarda Redes",
     "indice_perigo": {
-        "ataque": 6,
+        "ataque": 8,
         "disciplina": 10,
-        "dependencia": 2,
-        "geral": 4
+        "dependencia": 4,
+        "geral": 6
     },
     "melhor_marcador": {
-        "nome": "Gonçalo Vaz",
-        "posicao": "Avançado",
+        "nome": "Moisés",
+        "posicao": "Médio",
         "jogos": "7",
-        "golos": "2",
-        "media_golos": "0.29",
-        "titular": "5",
-        "suplente": "2",
-        "minutos": "518",
-        "amarelos": "4",
-        "assistencias": "1",
-        "vermelhos": "-"
+        "golos": "4",
+        "media_golos": "0.57",
+        "titular": "7",
+        "suplente": "-",
+        "minutos": "595",
+        "amarelos": "1",
+        "assistencias": "-",
+        "vermelhos": "1"
     },
     "mais_utilizado": {
         "nome": "Gonçalo Maia",
         "posicao": "Defesa",
-        "jogos": "8",
+        "jogos": "9",
         "golos": "0",
         "media_golos": "0.00",
-        "titular": "7",
+        "titular": "8",
         "suplente": "1",
-        "minutos": "644",
+        "minutos": "734",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "-"
@@ -41,53 +41,53 @@
     "mais_amarelos": {
         "nome": "Gonçalo Vaz",
         "posicao": "Avançado",
-        "jogos": "7",
+        "jogos": "8",
         "golos": "2",
-        "media_golos": "0.29",
-        "titular": "5",
+        "media_golos": "0.25",
+        "titular": "6",
         "suplente": "2",
-        "minutos": "518",
-        "amarelos": "4",
+        "minutos": "556",
+        "amarelos": "5",
         "assistencias": "1",
         "vermelhos": "-"
     },
     "top_golos": [
         {
-            "nome": "Gonçalo Vaz",
-            "posicao": "Avançado",
-            "jogos": "7",
-            "golos": "2",
-            "media_golos": "0.29",
-            "titular": "5",
-            "suplente": "2",
-            "minutos": "518",
-            "amarelos": "4",
-            "assistencias": "1",
-            "vermelhos": "-"
-        },
-        {
             "nome": "Moisés",
             "posicao": "Médio",
-            "jogos": "6",
-            "golos": "2",
-            "media_golos": "0.33",
-            "titular": "6",
+            "jogos": "7",
+            "golos": "4",
+            "media_golos": "0.57",
+            "titular": "7",
             "suplente": "-",
-            "minutos": "505",
+            "minutos": "595",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "1"
         },
         {
+            "nome": "Gonçalo Vaz",
+            "posicao": "Avançado",
+            "jogos": "8",
+            "golos": "2",
+            "media_golos": "0.25",
+            "titular": "6",
+            "suplente": "2",
+            "minutos": "556",
+            "amarelos": "5",
+            "assistencias": "1",
+            "vermelhos": "-"
+        },
+        {
             "nome": "Rafael Neves",
             "posicao": "Médio",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "1",
-            "media_golos": "0.14",
-            "titular": "5",
+            "media_golos": "0.12",
+            "titular": "6",
             "suplente": "2",
-            "minutos": "539",
-            "amarelos": "-",
+            "minutos": "629",
+            "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         },
@@ -107,12 +107,12 @@
         {
             "nome": "Diogo Martinho",
             "posicao": "Avançado",
-            "jogos": "6",
+            "jogos": "7",
             "golos": "1",
-            "media_golos": "0.17",
-            "titular": "4",
+            "media_golos": "0.14",
+            "titular": "5",
             "suplente": "2",
-            "minutos": "280",
+            "minutos": "350",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
@@ -122,12 +122,12 @@
         {
             "nome": "Gonçalo Maia",
             "posicao": "Defesa",
-            "jogos": "8",
+            "jogos": "9",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "1",
-            "minutos": "644",
+            "minutos": "734",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
@@ -135,12 +135,12 @@
         {
             "nome": "João Reis",
             "posicao": "Defesa",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "630",
+            "minutos": "720",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -148,12 +148,12 @@
         {
             "nome": "Telmo Ramos",
             "posicao": "Médio",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "555",
+            "minutos": "643",
             "amarelos": "2",
             "assistencias": "1",
             "vermelhos": "-"
@@ -161,12 +161,12 @@
         {
             "nome": "Paulo César",
             "posicao": "Defesa",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "543",
+            "minutos": "633",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -174,13 +174,13 @@
         {
             "nome": "Rafael Neves",
             "posicao": "Médio",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "1",
-            "media_golos": "0.14",
-            "titular": "5",
+            "media_golos": "0.12",
+            "titular": "6",
             "suplente": "2",
-            "minutos": "539",
-            "amarelos": "-",
+            "minutos": "629",
+            "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         }
@@ -189,25 +189,25 @@
         {
             "nome": "Gonçalo Vaz",
             "posicao": "Avançado",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "2",
-            "media_golos": "0.29",
-            "titular": "5",
+            "media_golos": "0.25",
+            "titular": "6",
             "suplente": "2",
-            "minutos": "518",
-            "amarelos": "4",
+            "minutos": "556",
+            "amarelos": "5",
             "assistencias": "1",
             "vermelhos": "-"
         },
         {
             "nome": "João Reis",
             "posicao": "Defesa",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "630",
+            "minutos": "720",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -215,12 +215,12 @@
         {
             "nome": "Telmo Ramos",
             "posicao": "Médio",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "555",
+            "minutos": "643",
             "amarelos": "2",
             "assistencias": "1",
             "vermelhos": "-"
@@ -228,25 +228,25 @@
         {
             "nome": "Paulo César",
             "posicao": "Defesa",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "543",
+            "minutos": "633",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
-            "nome": "Rui Calvino",
-            "posicao": "Defesa",
-            "jogos": "5",
-            "golos": "1",
-            "media_golos": "0.20",
-            "titular": "4",
-            "suplente": "1",
-            "minutos": "409",
+            "nome": "Miguel Silva",
+            "posicao": "Médio",
+            "jogos": "9",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "5",
+            "suplente": "4",
+            "minutos": "565",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -271,12 +271,12 @@
             {
                 "nome": "Gonçalo Maia",
                 "posicao": "Defesa",
-                "jogos": "8",
+                "jogos": "9",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "7",
+                "titular": "8",
                 "suplente": "1",
-                "minutos": "644",
+                "minutos": "734",
                 "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -284,12 +284,12 @@
             {
                 "nome": "João Reis",
                 "posicao": "Defesa",
-                "jogos": "7",
+                "jogos": "8",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "7",
+                "titular": "8",
                 "suplente": "-",
-                "minutos": "630",
+                "minutos": "720",
                 "amarelos": "2",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -297,12 +297,12 @@
             {
                 "nome": "Paulo César",
                 "posicao": "Defesa",
-                "jogos": "7",
+                "jogos": "8",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "7",
+                "titular": "8",
                 "suplente": "-",
-                "minutos": "543",
+                "minutos": "633",
                 "amarelos": "2",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -310,12 +310,12 @@
             {
                 "nome": "Rafael Santos",
                 "posicao": "Defesa",
-                "jogos": "6",
+                "jogos": "7",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "6",
+                "titular": "7",
                 "suplente": "-",
-                "minutos": "533",
+                "minutos": "623",
                 "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "1"
@@ -325,12 +325,12 @@
             {
                 "nome": "Telmo Ramos",
                 "posicao": "Médio",
-                "jogos": "7",
+                "jogos": "8",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "7",
+                "titular": "8",
                 "suplente": "-",
-                "minutos": "555",
+                "minutos": "643",
                 "amarelos": "2",
                 "assistencias": "1",
                 "vermelhos": "-"
@@ -338,12 +338,12 @@
             {
                 "nome": "Moisés",
                 "posicao": "Médio",
-                "jogos": "6",
-                "golos": "2",
-                "media_golos": "0.33",
-                "titular": "6",
+                "jogos": "7",
+                "golos": "4",
+                "media_golos": "0.57",
+                "titular": "7",
                 "suplente": "-",
-                "minutos": "505",
+                "minutos": "595",
                 "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "1"
@@ -351,26 +351,26 @@
             {
                 "nome": "Rafael Neves",
                 "posicao": "Médio",
-                "jogos": "7",
+                "jogos": "8",
                 "golos": "1",
-                "media_golos": "0.14",
-                "titular": "5",
+                "media_golos": "0.12",
+                "titular": "6",
                 "suplente": "2",
-                "minutos": "539",
-                "amarelos": "-",
+                "minutos": "629",
+                "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "-"
             },
             {
                 "nome": "Miguel Silva",
                 "posicao": "Médio",
-                "jogos": "8",
+                "jogos": "9",
                 "golos": "0",
                 "media_golos": "0.00",
                 "titular": "5",
-                "suplente": "3",
-                "minutos": "513",
-                "amarelos": "1",
+                "suplente": "4",
+                "minutos": "565",
+                "amarelos": "2",
                 "assistencias": "-",
                 "vermelhos": "-"
             }
@@ -379,13 +379,13 @@
             {
                 "nome": "Gonçalo Vaz",
                 "posicao": "Avançado",
-                "jogos": "7",
+                "jogos": "8",
                 "golos": "2",
-                "media_golos": "0.29",
-                "titular": "5",
+                "media_golos": "0.25",
+                "titular": "6",
                 "suplente": "2",
-                "minutos": "518",
-                "amarelos": "4",
+                "minutos": "556",
+                "amarelos": "5",
                 "assistencias": "1",
                 "vermelhos": "-"
             },
@@ -407,18 +407,18 @@
     "jogadores_chave": [
         {
             "tipo": "Melhor Marcador",
-            "nome": "Gonçalo Vaz",
-            "valor": "2"
+            "nome": "Moisés",
+            "valor": "4"
         },
         {
             "tipo": "Mais Utilizado",
             "nome": "Gonçalo Maia",
-            "valor": "644"
+            "valor": "734"
         },
         {
             "tipo": "Mais Amarelos",
             "nome": "Gonçalo Vaz",
-            "valor": "4"
+            "valor": "5"
         }
     ],
     "jogadores_a_condicionar": [
@@ -447,26 +447,26 @@
             "posicao": "Defesa"
         },
         {
-            "nome": "Gonçalo Vaz",
-            "posicao": "Avançado"
+            "nome": "Moisés",
+            "posicao": "Médio"
         },
         {
             "nome": "Miguel Silva",
             "posicao": "Médio"
         },
         {
-            "nome": "Moisés",
-            "posicao": "Médio"
+            "nome": "Gonçalo Vaz",
+            "posicao": "Avançado"
         }
     ],
     "armas_ofensivas": [
         {
-            "nome": "Gonçalo Vaz",
-            "golos": "2",
+            "nome": "Moisés",
+            "golos": "4",
             "motivo": "Produção ofensiva relevante"
         },
         {
-            "nome": "Moisés",
+            "nome": "Gonçalo Vaz",
             "golos": "2",
             "motivo": "Produção ofensiva relevante"
         }
@@ -481,33 +481,30 @@
         {
             "nome": "Benjamim Indeque",
             "golos": 1,
-            "minutos": 160,
-            "eficacia": 0.56
-        },
-        {
-            "nome": "Diogo Martinho",
-            "golos": 1,
-            "minutos": 280,
-            "eficacia": 0.32
+            "minutos": 180,
+            "eficacia": 0.5
         }
     ],
     "pontos_fortes": [
         "Distribuição ofensiva por vários jogadores.",
-        "Núcleo titular muito estável."
+        "Núcleo titular muito estável.",
+        "Possui uma referência ofensiva clara."
     ],
-    "pontos_fracos": [],
+    "pontos_fracos": [
+        "Dependência ofensiva do melhor marcador."
+    ],
     "alertas": [
+        "Moisés soma 4 golos.",
         "Gonçalo Vaz soma 2 golos.",
-        "Moisés soma 2 golos.",
-        "Gonçalo Vaz acumula 4 amarelos.",
+        "Gonçalo Vaz acumula 5 amarelos.",
         "João Reis acumula 2 amarelos.",
         "Telmo Ramos acumula 2 amarelos.",
         "Paulo César acumula 2 amarelos.",
-        "Rui Calvino acumula 2 amarelos.",
+        "Miguel Silva acumula 2 amarelos.",
         "Guilherme Santos apresenta elevada eficácia por minuto jogado."
     ],
     "recomendacoes": [
-        "Condicionar Gonçalo Vaz na zona de finalização.",
+        "Condicionar Moisés na zona de finalização.",
         "Monitorizar Gonçalo Maia porque é peça central da equipa.",
         "Atenção ao impacto das substituições ofensivas.",
         "Evitar foco excessivo num único jogador adversário."
@@ -515,19 +512,21 @@
     "resumo_tecnico": [
         "Distribuição ofensiva por vários jogadores.",
         "Núcleo titular muito estável.",
-        "Gonçalo Vaz é a principal referência ofensiva.",
+        "Possui uma referência ofensiva clara.",
+        "Dependência ofensiva do melhor marcador.",
+        "Moisés é a principal referência ofensiva.",
         "Guilherme Santos destaca-se pela eficácia quando entra."
     ],
     "jogadores": [
         {
             "nome": "Gonçalo Maia",
             "posicao": "Defesa",
-            "jogos": "8",
+            "jogos": "9",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "1",
-            "minutos": "644",
+            "minutos": "734",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
@@ -535,12 +534,12 @@
         {
             "nome": "João Reis",
             "posicao": "Defesa",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "630",
+            "minutos": "720",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -548,12 +547,12 @@
         {
             "nome": "Telmo Ramos",
             "posicao": "Médio",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "555",
+            "minutos": "643",
             "amarelos": "2",
             "assistencias": "1",
             "vermelhos": "-"
@@ -561,12 +560,12 @@
         {
             "nome": "Paulo César",
             "posicao": "Defesa",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "543",
+            "minutos": "633",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -574,67 +573,67 @@
         {
             "nome": "Rafael Neves",
             "posicao": "Médio",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "1",
-            "media_golos": "0.14",
-            "titular": "5",
+            "media_golos": "0.12",
+            "titular": "6",
             "suplente": "2",
-            "minutos": "539",
-            "amarelos": "-",
+            "minutos": "629",
+            "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
             "nome": "Rafael Santos",
             "posicao": "Defesa",
-            "jogos": "6",
+            "jogos": "7",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "6",
+            "titular": "7",
             "suplente": "-",
-            "minutos": "533",
+            "minutos": "623",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "1"
-        },
-        {
-            "nome": "Gonçalo Vaz",
-            "posicao": "Avançado",
-            "jogos": "7",
-            "golos": "2",
-            "media_golos": "0.29",
-            "titular": "5",
-            "suplente": "2",
-            "minutos": "518",
-            "amarelos": "4",
-            "assistencias": "1",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Miguel Silva",
-            "posicao": "Médio",
-            "jogos": "8",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "5",
-            "suplente": "3",
-            "minutos": "513",
-            "amarelos": "1",
-            "assistencias": "-",
-            "vermelhos": "-"
         },
         {
             "nome": "Moisés",
             "posicao": "Médio",
-            "jogos": "6",
-            "golos": "2",
-            "media_golos": "0.33",
-            "titular": "6",
+            "jogos": "7",
+            "golos": "4",
+            "media_golos": "0.57",
+            "titular": "7",
             "suplente": "-",
-            "minutos": "505",
+            "minutos": "595",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "1"
+        },
+        {
+            "nome": "Miguel Silva",
+            "posicao": "Médio",
+            "jogos": "9",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "5",
+            "suplente": "4",
+            "minutos": "565",
+            "amarelos": "2",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Gonçalo Vaz",
+            "posicao": "Avançado",
+            "jogos": "8",
+            "golos": "2",
+            "media_golos": "0.25",
+            "titular": "6",
+            "suplente": "2",
+            "minutos": "556",
+            "amarelos": "5",
+            "assistencias": "1",
+            "vermelhos": "-"
         },
         {
             "nome": "Rui Calvino",
@@ -676,6 +675,19 @@
             "vermelhos": "-"
         },
         {
+            "nome": "Diogo Martinho",
+            "posicao": "Avançado",
+            "jogos": "7",
+            "golos": "1",
+            "media_golos": "0.14",
+            "titular": "5",
+            "suplente": "2",
+            "minutos": "350",
+            "amarelos": "1",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
             "nome": "Hugo Teixeira",
             "posicao": "Defesa",
             "jogos": "4",
@@ -684,19 +696,6 @@
             "titular": "4",
             "suplente": "-",
             "minutos": "311",
-            "amarelos": "1",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Diogo Martinho",
-            "posicao": "Avançado",
-            "jogos": "6",
-            "golos": "1",
-            "media_golos": "0.17",
-            "titular": "4",
-            "suplente": "2",
-            "minutos": "280",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
@@ -715,6 +714,19 @@
             "vermelhos": "-"
         },
         {
+            "nome": "Benjamim Indeque",
+            "posicao": "Avançado",
+            "jogos": "5",
+            "golos": "1",
+            "media_golos": "0.20",
+            "titular": "1",
+            "suplente": "4",
+            "minutos": "180",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
             "nome": "Pedro Guerreiro",
             "posicao": "Defesa",
             "jogos": "5",
@@ -724,19 +736,6 @@
             "suplente": "3",
             "minutos": "165",
             "amarelos": "2",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Benjamim Indeque",
-            "posicao": "Avançado",
-            "jogos": "4",
-            "golos": "1",
-            "media_golos": "0.25",
-            "titular": "1",
-            "suplente": "3",
-            "minutos": "160",
-            "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
         },
@@ -763,6 +762,32 @@
             "suplente": "1",
             "minutos": "131",
             "amarelos": "1",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Ramon",
+            "posicao": "Guarda Redes",
+            "jogos": "1",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "1",
+            "suplente": "-",
+            "minutos": "90",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "António Dias",
+            "posicao": "Avançado",
+            "jogos": "1",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "1",
+            "suplente": "-",
+            "minutos": "90",
+            "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
         },
@@ -806,6 +831,19 @@
             "vermelhos": "-"
         },
         {
+            "nome": "Diogo Schroeder",
+            "posicao": "Avançado",
+            "jogos": "4",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "-",
+            "suplente": "4",
+            "minutos": "11",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
             "nome": "David Sequeira",
             "posicao": "Médio",
             "jogos": "2",
@@ -819,33 +857,7 @@
             "vermelhos": "-"
         },
         {
-            "nome": "Diogo Schroeder",
-            "posicao": "Avançado",
-            "jogos": "3",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "-",
-            "suplente": "3",
-            "minutos": "9",
-            "amarelos": "-",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
             "nome": "Duarte Farias",
-            "posicao": "Guarda Redes",
-            "jogos": "0",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "-",
-            "suplente": "-",
-            "minutos": "-",
-            "amarelos": "-",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Ramon",
             "posicao": "Guarda Redes",
             "jogos": "0",
             "golos": "0",
@@ -912,6 +924,19 @@
         {
             "nome": "Rodrigo Franco",
             "posicao": "Guarda Redes",
+            "jogos": "0",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "-",
+            "suplente": "-",
+            "minutos": "-",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Rafael Garcia",
+            "posicao": "Defesa",
             "jogos": "0",
             "golos": "0",
             "media_golos": "0.00",

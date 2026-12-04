@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "30-11-2026 11:29:31",
+  "ultima_atualizacao": "04-12-2026 17:31:50",
   "seniores": {
     "proximo_jogo": {
       "casa": "CD Belas",
@@ -21,22 +21,26 @@
     },
     "proximo_adversario": {
       "nome": "CD Belas",
-      "castigados": 0
+      "castigados": 4
     },
     "cartoes": {
-      "total": 39,
-      "jogadores": 17,
+      "total": 44,
+      "jogadores": 18,
       "ranking": [
         {
-          "nome": "DANIEL CALDAS",
-          "cartoes": 4
-        },
-        {
           "nome": "JOSE FURTADO",
-          "cartoes": 4
+          "cartoes": 5
         },
         {
           "nome": "MIGUEL FONSECA",
+          "cartoes": 5
+        },
+        {
+          "nome": "PEDRO PAULINO",
+          "cartoes": 5
+        },
+        {
+          "nome": "DANIEL CALDAS",
           "cartoes": 4
         },
         {
@@ -44,8 +48,8 @@
           "cartoes": 4
         },
         {
-          "nome": "PEDRO PAULINO",
-          "cartoes": 4
+          "nome": "BRUNO MOTA",
+          "cartoes": 3
         },
         {
           "nome": "GONCALO SILVA",
@@ -54,10 +58,6 @@
         {
           "nome": "RENAN LIMA",
           "cartoes": 3
-        },
-        {
-          "nome": "BRUNO MOTA",
-          "cartoes": 2
         },
         {
           "nome": "HENRIQUE MARTINS",
@@ -69,6 +69,10 @@
         },
         {
           "nome": "ANDRE PECURTO",
+          "cartoes": 2
+        },
+        {
+          "nome": "GUILHERME AZEVEDO",
           "cartoes": 2
         },
         {
@@ -98,32 +102,48 @@
       ],
       "risco": [
         {
-          "nome": "DANIEL CALDAS",
-          "cartoes": 4
-        },
-        {
           "nome": "JOSE FURTADO",
-          "cartoes": 4
+          "cartoes": 5
         },
         {
           "nome": "MIGUEL FONSECA",
+          "cartoes": 5
+        },
+        {
+          "nome": "PEDRO PAULINO",
+          "cartoes": 5
+        },
+        {
+          "nome": "DANIEL CALDAS",
           "cartoes": 4
         },
         {
           "nome": "NUNO GOMES",
           "cartoes": 4
-        },
-        {
-          "nome": "PEDRO PAULINO",
-          "cartoes": 4
         }
       ]
     },
     "castigos": {
-      "ativos": 1,
+      "ativos": 5,
       "lista": [
         {
-          "nome": "GONCALO FILIPE MIRANDA SILVA",
+          "nome": "JOSE LUIS ANTUNES TAVARES FURTADO",
+          "jogos": 1
+        },
+        {
+          "nome": "JOSE LUIS ANTUNES TAVARES FURTADO",
+          "jogos": 2
+        },
+        {
+          "nome": "MIGUEL ASSUNCAO FONSECA",
+          "jogos": 1
+        },
+        {
+          "nome": "PEDRO MARTIM SOUSA PAULINO",
+          "jogos": 1
+        },
+        {
+          "nome": "SANA SAMBU",
           "jogos": 2
         }
       ]
