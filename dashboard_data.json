@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "04-12-2026 17:31:50",
+  "ultima_atualizacao": "07-12-2026 15:10:52",
   "seniores": {
     "proximo_jogo": {
       "casa": "CD Belas",
@@ -197,6 +197,19 @@
   "classificacao": [
     {
       "pos": 1,
+      "equipa": "Real SC B",
+      "pts": 23,
+      "j": 9,
+      "v": 7,
+      "e": 2,
+      "d": 0,
+      "gm": 32,
+      "gs": 4,
+      "dg": "+28",
+      "rio_mouro": false
+    },
+    {
+      "pos": 2,
       "equipa": "SRD Negrais",
       "pts": 22,
       "j": 9,
@@ -206,19 +219,6 @@
       "gm": 20,
       "gs": 10,
       "dg": "+10",
-      "rio_mouro": false
-    },
-    {
-      "pos": 2,
-      "equipa": "Real SC B",
-      "pts": 20,
-      "j": 8,
-      "v": 6,
-      "e": 2,
-      "d": 0,
-      "gm": 29,
-      "gs": 4,
-      "dg": "+25",
       "rio_mouro": false
     },
     {
@@ -327,19 +327,6 @@
     },
     {
       "pos": 11,
-      "equipa": "CD Belas",
-      "pts": 6,
-      "j": 8,
-      "v": 1,
-      "e": 3,
-      "d": 4,
-      "gm": 8,
-      "gs": 15,
-      "dg": "-7",
-      "rio_mouro": false
-    },
-    {
-      "pos": 12,
       "equipa": "FC Despertar",
       "pts": 6,
       "j": 9,
@@ -349,6 +336,19 @@
       "gm": 16,
       "gs": 24,
       "dg": "-8",
+      "rio_mouro": false
+    },
+    {
+      "pos": 12,
+      "equipa": "CD Belas",
+      "pts": 6,
+      "j": 9,
+      "v": 1,
+      "e": 3,
+      "d": 5,
+      "gm": 8,
+      "gs": 18,
+      "dg": "-10",
       "rio_mouro": false
     },
     {
@@ -369,6 +369,19 @@
     "top2": [
       {
         "pos": 1,
+        "equipa": "Real SC B",
+        "pts": 23,
+        "j": 9,
+        "v": 7,
+        "e": 2,
+        "d": 0,
+        "gm": 32,
+        "gs": 4,
+        "dg": "+28",
+        "rio_mouro": false
+      },
+      {
+        "pos": 2,
         "equipa": "SRD Negrais",
         "pts": 22,
         "j": 9,
@@ -378,25 +391,25 @@
         "gm": 20,
         "gs": 10,
         "dg": "+10",
-        "rio_mouro": false
-      },
-      {
-        "pos": 2,
-        "equipa": "Real SC B",
-        "pts": 20,
-        "j": 8,
-        "v": 6,
-        "e": 2,
-        "d": 0,
-        "gm": 29,
-        "gs": 4,
-        "dg": "+25",
         "rio_mouro": false
       }
     ],
     "acima": [
       {
         "pos": 1,
+        "equipa": "Real SC B",
+        "pts": 23,
+        "j": 9,
+        "v": 7,
+        "e": 2,
+        "d": 0,
+        "gm": 32,
+        "gs": 4,
+        "dg": "+28",
+        "rio_mouro": false
+      },
+      {
+        "pos": 2,
         "equipa": "SRD Negrais",
         "pts": 22,
         "j": 9,
@@ -406,19 +419,6 @@
         "gm": 20,
         "gs": 10,
         "dg": "+10",
-        "rio_mouro": false
-      },
-      {
-        "pos": 2,
-        "equipa": "Real SC B",
-        "pts": 20,
-        "j": 8,
-        "v": 6,
-        "e": 2,
-        "d": 0,
-        "gm": 29,
-        "gs": 4,
-        "dg": "+25",
         "rio_mouro": false
       }
     ],
@@ -467,19 +467,28 @@
   "dashboard": {
     "adversario": {
       "nome": "CD Belas",
-      "posicao": 11,
+      "posicao": 12,
       "pontos": 6,
-      "jogos": 8,
+      "jogos": 9,
       "vitorias": 1,
       "empates": 3,
-      "derrotas": 4,
+      "derrotas": 5,
       "gm": 8,
-      "gs": 15,
-      "dg": "-7",
+      "gs": 18,
+      "dg": "-10",
       "slug": "cd-belas",
       "id": "10219",
       "url": "https://www.zerozero.pt/equipa/cd-belas/10219/jogos",
       "ultimos_resultados": [
+        {
+          "estado": "D",
+          "data": "2026-12-06",
+          "hora": "15:00",
+          "local": "(C)",
+          "adversario": "Real SC B",
+          "resultado": "0-3",
+          "texto": "CD Belas 0-3 Real SC B"
+        },
         {
           "estado": "E",
           "data": "2026-11-29",
@@ -515,15 +524,6 @@
           "adversario": "Vila Verde",
           "resultado": "3-1",
           "texto": "Vila Verde 3-1 CD Belas"
-        },
-        {
-          "estado": "E",
-          "data": "2026-10-11",
-          "hora": "15:00",
-          "local": "(F)",
-          "adversario": "Sintrense B",
-          "resultado": "1-1",
-          "texto": "Sintrense B 1-1 CD Belas"
         }
       ],
       "indisponiveis": []
