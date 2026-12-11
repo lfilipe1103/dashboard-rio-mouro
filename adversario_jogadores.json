@@ -140,7 +140,7 @@
             "media_golos": "0.00",
             "titular": "9",
             "suplente": "-",
-            "minutos": "783",
+            "minutos": "782",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -179,7 +179,7 @@
             "media_golos": "0.00",
             "titular": "9",
             "suplente": "-",
-            "minutos": "708",
+            "minutos": "715",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -220,7 +220,7 @@
             "media_golos": "0.00",
             "titular": "9",
             "suplente": "-",
-            "minutos": "783",
+            "minutos": "782",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -246,7 +246,7 @@
             "media_golos": "0.00",
             "titular": "9",
             "suplente": "-",
-            "minutos": "708",
+            "minutos": "715",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -289,7 +289,7 @@
                 "media_golos": "0.00",
                 "titular": "9",
                 "suplente": "-",
-                "minutos": "783",
+                "minutos": "782",
                 "amarelos": "2",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -302,7 +302,7 @@
                 "media_golos": "0.00",
                 "titular": "9",
                 "suplente": "-",
-                "minutos": "708",
+                "minutos": "715",
                 "amarelos": "2",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -475,13 +475,13 @@
         {
             "nome": "Guilherme Santos",
             "golos": 1,
-            "minutos": 103,
-            "eficacia": 0.87
+            "minutos": 96,
+            "eficacia": 0.94
         },
         {
             "nome": "Benjamim Indeque",
             "golos": 1,
-            "minutos": 207,
+            "minutos": 208,
             "eficacia": 0.43
         }
     ],
@@ -539,7 +539,7 @@
             "media_golos": "0.00",
             "titular": "9",
             "suplente": "-",
-            "minutos": "783",
+            "minutos": "782",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -578,7 +578,7 @@
             "media_golos": "0.00",
             "titular": "9",
             "suplente": "-",
-            "minutos": "708",
+            "minutos": "715",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -708,7 +708,7 @@
             "media_golos": "0.17",
             "titular": "1",
             "suplente": "5",
-            "minutos": "207",
+            "minutos": "208",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
@@ -812,7 +812,7 @@
             "media_golos": "0.33",
             "titular": "1",
             "suplente": "2",
-            "minutos": "103",
+            "minutos": "96",
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
@@ -825,7 +825,7 @@
             "media_golos": "0.00",
             "titular": "1",
             "suplente": "-",
-            "minutos": "75",
+            "minutos": "82",
             "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
@@ -851,7 +851,7 @@
             "media_golos": "0.00",
             "titular": "-",
             "suplente": "5",
-            "minutos": "26",
+            "minutos": "19",
             "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"

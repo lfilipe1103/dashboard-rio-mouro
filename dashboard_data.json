@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "07-12-2026 15:10:52",
+  "ultima_atualizacao": "11-12-2026 18:05:53",
   "seniores": {
     "proximo_jogo": {
       "casa": "CD Belas",
@@ -21,7 +21,7 @@
     },
     "proximo_adversario": {
       "nome": "CD Belas",
-      "castigados": 4
+      "castigados": 0
     },
     "cartoes": {
       "total": 44,
@@ -124,29 +124,8 @@
       ]
     },
     "castigos": {
-      "ativos": 5,
-      "lista": [
-        {
-          "nome": "JOSE LUIS ANTUNES TAVARES FURTADO",
-          "jogos": 1
-        },
-        {
-          "nome": "JOSE LUIS ANTUNES TAVARES FURTADO",
-          "jogos": 2
-        },
-        {
-          "nome": "MIGUEL ASSUNCAO FONSECA",
-          "jogos": 1
-        },
-        {
-          "nome": "PEDRO MARTIM SOUSA PAULINO",
-          "jogos": 1
-        },
-        {
-          "nome": "SANA SAMBU",
-          "jogos": 2
-        }
-      ]
+      "ativos": 0,
+      "lista": []
     },
     "multas": {
       "total": 0.0,
