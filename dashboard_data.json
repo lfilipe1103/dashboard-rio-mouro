@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "19-12-2026 01:07:48",
+  "ultima_atualizacao": "19-12-2026 01:08:36",
   "seniores": {
     "proximo_jogo": {
       "casa": "Rio de Mouro",
@@ -475,7 +475,53 @@
       "slug": "vila-verde",
       "id": "36531",
       "url": "https://www.zerozero.pt/equipa/vila-verde/36531/jogos",
-      "ultimos_resultados": [],
+      "ultimos_resultados": [
+        {
+          "estado": "D",
+          "data": "2026-12-13",
+          "hora": "15:00",
+          "local": "(C)",
+          "adversario": "Agualva",
+          "resultado": "1-4",
+          "texto": "Vila Verde 1-4 Agualva"
+        },
+        {
+          "estado": "E",
+          "data": "2026-11-29",
+          "hora": "18:15",
+          "local": "(F)",
+          "adversario": "1º Dezembro C",
+          "resultado": "0-0",
+          "texto": "1º Dezembro C 0-0 Vila Verde"
+        },
+        {
+          "estado": "D",
+          "data": "2026-11-15",
+          "hora": "15:00",
+          "local": "(C)",
+          "adversario": "SRD Negrais",
+          "resultado": "2-4",
+          "texto": "Vila Verde 2-4 SRD Negrais"
+        },
+        {
+          "estado": "D",
+          "data": "2026-11-08",
+          "hora": "15:00",
+          "local": "(F)",
+          "adversario": "Real SC B",
+          "resultado": "6-0",
+          "texto": "Real SC B 6-0 Vila Verde"
+        },
+        {
+          "estado": "D",
+          "data": "2026-10-25",
+          "hora": "15:00",
+          "local": "(C)",
+          "adversario": "Sintrense B",
+          "resultado": "0-1",
+          "texto": "Vila Verde 0-1 Sintrense B"
+        }
+      ],
       "indisponiveis": []
     }
   },
