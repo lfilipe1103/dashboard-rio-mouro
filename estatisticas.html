@@ -1,744 +1,610 @@
 <!DOCTYPE html>
 <html lang="pt">
-
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Estatísticas Individuais</title>
-
-<style>
-
-:root{
-    --bg:#06111f;
-    --card:#13213a;
-    --card2:#1c2d4a;
-    --border:#2d4369;
-    --text:#ffffff;
-    --muted:#9fb0c9;
-    --green:#22c55e;
-    --yellow:#facc15;
-    --red:#ef4444;
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:"Segoe UI",Arial,sans-serif;
-    padding:15px;
-}
-
-.container{
-    max-width:1200px;
-    margin:auto;
-}
-
-.card{
-    background:#10203d;
-    border:1px solid #2e4c78;
-    border-radius:20px;
-    padding:18px;
-    margin-bottom:15px;
-    box-shadow:0 8px 30px rgba(0,0,0,.35);
-}
-
-.topo{
-    text-align:center;
-    background:linear-gradient(
-        135deg,
-        #0f172a,
-        #1e3a8a
-    );
-}
-
-.logo{
-    display:flex;
-    justify-content:center;
-    margin-bottom:15px;
-}
-
-.logo img{
-    width:110px;
-    height:110px;
-    object-fit:contain;
-}
-
-.titulo{
-    font-size:20px;
-    font-weight:700;
-    margin-bottom:10px;
-}
-
-.subtitulo{
-    color:var(--muted);
-}
-
-.grid-kpis{
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(3,1fr);
-
-    gap:15px;
-
-}
-
-.estat-item{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:var(--card2);
-    border-radius:12px;
-    padding:12px;
-    margin-bottom:8px;
-}
-
-.rank{
-    color:var(--yellow);
-    font-weight:800;
-}
-
-.valor{
-    color:var(--green);
-    font-weight:800;
-}
-
-input{
-    width:100%;
-    padding:14px;
-    border:1px solid #314b77;
-    border-radius:12px;
-    background:#0b172c;
-    color:white;
-}
-
-.jogador{
-
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-
-    background:var(--card2);
-
-    border-radius:14px;
-
-    padding:14px;
-
-    margin-bottom:8px;
-
-    cursor:pointer;
-
-    transition:.25s;
-}
-
-.jogador:hover{
-    background:#27416a;
-}
-
-.info-jogador{
-    display:flex;
-    flex-direction:column;
-    gap:4px;
-}
-
-.posicao{
-    color:var(--muted);
-    font-size:13px;
-}
-
-.resumo{
-    color:#facc15;
-    font-size:13px;
-}
-
-.modal{
-    position:fixed;
-    inset:0;
-    background:rgba(0,0,0,.75);
-    display:none;
-    justify-content:center;
-    align-items:center;
-    padding:20px;
-}
-
-.modal-card{
-    width:100%;
-    max-width:800px;
-}
-
-.grid-detalhe{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:10px;
-}
-
-.kpi{
-    background:var(--card2);
-    border-radius:14px;
-    padding:15px;
-    text-align:center;
-}
-
-.kpi-num{
-    font-size:30px;
-    font-weight:800;
-    color:var(--green);
-}
-
-.kpi-label{
-    color:var(--muted);
-    margin-top:5px;
-}
-
-.btn{
-    width:100%;
-    border:none;
-    border-radius:12px;
-    padding:14px;
-    font-weight:700;
-    cursor:pointer;
-    color:white;
-}
-
-.btn-voltar{
-    background:#1c2d4a;
-}
-
-@media(max-width:900px){
-
-    .grid-kpis{
-        grid-template-columns:1fr;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estatísticas Individuais • GD Rio de Mouro</title>
+  <style>
+    :root {
+      --bg-deep: #050b14;
+      --bg-grad: #0c192e;
+      --card: rgba(16, 30, 54, 0.88);
+      --card-inner: #0b1526;
+      --border: rgba(56, 89, 138, 0.45);
+      --gold: #facc15;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --yellow: #eab308;
+      --red: #ef4444;
+      --blue: #3b82f6;
     }
 
-    .grid-detalhe{
-        grid-template-columns:1fr 1fr;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-}
+    body {
+      background: radial-gradient(circle at top center, var(--bg-grad) 0%, var(--bg-deep) 75%);
+      color: var(--text);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      padding: 16px;
+      min-height: 100vh;
+    }
 
-</style>
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
 
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    /* TOPO HERO */
+    .topo {
+      text-align: center;
+      background: linear-gradient(145deg, #0d1b33 0%, #162e58 100%);
+      border-top: 3px solid var(--green);
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .logo img {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5));
+    }
+
+    .tag-sec {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #86efac;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+    }
+
+    .subtitulo {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    .titulo {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* TOP 5 KPIS */
+    .grid-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .grid-kpis .card {
+      margin-bottom: 0;
+    }
+
+    .estat-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.45);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .estat-item:last-child { margin-bottom: 0; }
+
+    .estat-item:hover {
+      transform: translateX(3px);
+      border-color: var(--gold);
+    }
+
+    .rank {
+      display: inline-block;
+      width: 20px;
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    .valor {
+      color: var(--green);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .valor-amarelo {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    /* PESQUISA & FILTROS */
+    .search-box {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--card-inner);
+      color: white;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    input:focus {
+      border-color: var(--gold);
+    }
+
+    .filtros-pos {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filtro-btn {
+      border: 1px solid var(--border);
+      background: var(--card-inner);
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filtro-btn:hover {
+      border-color: var(--gold);
+      color: var(--text);
+    }
+
+    .filtro-btn.ativo {
+      background: var(--gold);
+      color: #050b14;
+      border-color: var(--gold);
+    }
+
+    /* LISTA PLANTEL */
+    .plantel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .jogador {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.5);
+      border-radius: 14px;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .jogador:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      background: #13223d;
+    }
+
+    .info-jogador {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .nome-jog {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .posicao {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .badges-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 2px;
+    }
+
+    .mini-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #e2e8f0;
+    }
+
+    .mini-badge.risco {
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.35);
+    }
+
+    /* MODAL */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 7, 14, 0.85);
+      backdrop-filter: blur(6px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 680px;
+      background: #0f1d36;
+      border: 1px solid var(--gold);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+    }
+
+    .modal-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .modal-nome {
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    .grid-detalhe {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .kpi {
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.5);
+      border-radius: 14px;
+      padding: 14px 10px;
+      text-align: center;
+    }
+
+    .kpi-num {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--text);
+    }
+
+    .kpi-label {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* BOTÕES */
+    .btn {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 16px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      color: white;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .btn-voltar {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-fechar {
+      background: #1e293b;
+      border-radius: 12px;
+      padding: 13px;
+    }
+
+    @media (max-width: 820px) {
+      .grid-kpis { grid-template-columns: 1fr; }
+      .plantel-grid { grid-template-columns: 1fr; }
+      .grid-detalhe { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
 </head>
-
 <body>
+  <div class="container">
 
-<div class="container">
-
-<div class="card topo">
-
-    <div class="logo">
-        <img src="logo.png">
+    <!-- CABEÇALHO -->
+    <div class="card topo">
+      <div class="logo"><img src="logo.png" alt="GD Rio de Mouro"></div>
+      <div><span class="tag-sec">Plantel Sénior • Rendimento</span></div>
+      <h1>ESTATÍSTICAS INDIVIDUAIS</h1>
+      <div class="subtitulo">Dados oficiais atualizados via ZeroZero</div>
     </div>
 
-    <h1>
-        ESTATÍSTICAS INDIVIDUAIS
-    </h1>
-
-    <br>
-
-    <div class="subtitulo">
-        Atualizado via ZeroZero
-    </div>
-
-</div>
-
-<div class="grid-kpis">
-
-    <div class="card">
-
-        <div class="titulo">
-            ⚽ Top 5 Marcadores
-        </div>
-
+    <!-- TOP 5 -->
+    <div class="grid-kpis">
+      <div class="card">
+        <div class="titulo"><span>⚽ Top 5 Marcadores</span></div>
         <div id="topMarcadores"></div>
+      </div>
 
-    </div>
-
-    <div class="card">
-
-        <div class="titulo">
-            ⏱️ Top 5 Minutos
-        </div>
-
+      <div class="card">
+        <div class="titulo"><span>⏱️ Top 5 Minutos</span></div>
         <div id="topMinutos"></div>
+      </div>
 
-    </div>
-
-    <div class="card">
-
-        <div class="titulo">
-            🟨 Top 5 Amarelos
-        </div>
-
+      <div class="card">
+        <div class="titulo"><span>🟨 Top 5 Amarelos</span></div>
         <div id="topAmarelos"></div>
-
+      </div>
     </div>
 
-</div>
-
-<div class="card">
-
-    <input
-        type="text"
-        id="pesquisa"
-        placeholder="Pesquisar jogador...">
-
-</div>
-
-<div class="card">
-
-    <div class="titulo">
-        Plantel
+    <!-- PESQUISA E FILTROS -->
+    <div class="card">
+      <div class="search-box">
+        <input type="text" id="pesquisa" placeholder="🔍 Pesquisar jogador por nome...">
+      </div>
+      <div class="filtros-pos" id="filtrosPosicao">
+        <button class="filtro-btn ativo" data-pos="TODOS">Todos</button>
+        <button class="filtro-btn" data-pos="GUARDA">Guarda-Redes</button>
+        <button class="filtro-btn" data-pos="DEFESA">Defesas</button>
+        <button class="filtro-btn" data-pos="MÉDIO">Médios</button>
+        <button class="filtro-btn" data-pos="AVANÇADO">Avançados</button>
+      </div>
     </div>
 
-    <div id="listaJogadores">
-
-        A carregar...
-
+    <!-- PLANTEL -->
+    <div class="card">
+      <div class="titulo">
+        <span>👥 Plantel</span>
+        <span id="contadorJogadores" style="color:var(--gold);">0 jogadores</span>
+      </div>
+      <div id="listaJogadores" class="plantel-grid">A carregar...</div>
     </div>
 
-</div>
-
-<div
-    class="modal"
-    id="modal">
-
-    <div class="card modal-card">
-
-        <div
-            id="nomeJogador"
-            class="titulo">
+    <!-- MODAL DETALHE -->
+    <div class="modal" id="modal" onclick="fecharModalFora(event)">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div id="nomeJogador" class="modal-nome"></div>
+          <div id="posicaoJogador" class="subtitulo" style="font-size:14px;"></div>
         </div>
-
-        <div
-            id="posicaoJogador"
-            class="subtitulo">
-        </div>
-
-        <br>
-
-        <div
-            id="estatisticasDetalhe"
-            class="grid-detalhe">
-        </div>
-
-        <br>
-
-        <button
-            class="btn btn-voltar"
-            onclick="fecharModal()">
-
-            Fechar
-
-        </button>
-
+        <div id="estatisticasDetalhe" class="grid-detalhe"></div>
+        <button class="btn btn-fechar" onclick="fecharModal()">Fechar Ficha</button>
+      </div>
     </div>
 
-</div>
+    <!-- VOLTAR -->
+    <button class="btn btn-voltar" onclick="location.href='index.html'">⬅️ Voltar ao Menu Principal</button>
 
-<div class="card">
+  </div>
 
-    <button
-        class="btn btn-voltar"
-        onclick="history.back()">
+  <script>
+    let jogadores = [];
+    let filtroPosAtual = "TODOS";
 
-        ← Voltar
+    async function carregarDados() {
+      try {
+        const response = await fetch("jogadores.json?t=" + Date.now());
+        jogadores = await response.json();
 
-    </button>
-
-</div>
-
-</div>
-
-<script>
-
-let jogadores = [];
-
-async function carregarDados(){
-
-    try{
-
-        const response =
-            await fetch(
-                "jogadores.json"
-            );
-
-        jogadores =
-            await response.json();
-
-        jogadores.forEach(j=>{
-
-            if(j.golos === "-")
-                j.golos = 0;
-
-            if(j.minutos === "-")
-                j.minutos = 0;
-
-            if(j.assistencias === "-")
-                j.assistencias = 0;
-
-            if(j.amarelos === "-")
-                j.amarelos = 0;
-
-            if(j.vermelhos === "-")
-                j.vermelhos = 0;
-
-            if(j.suplente === "-")
-                j.suplente = 0;
-
+        jogadores.forEach(j => {
+          if (j.golos === "-" || j.golos == null) j.golos = 0;
+          if (j.minutos === "-" || j.minutos == null) j.minutos = 0;
+          if (j.assistencias === "-" || j.assistencias == null) j.assistencias = 0;
+          if (j.amarelos === "-" || j.amarelos == null) j.amarelos = 0;
+          if (j.vermelhos === "-" || j.vermelhos == null) j.vermelhos = 0;
+          if (j.suplente === "-" || j.suplente == null) j.suplente = 0;
+          if (j.jogos === "-" || j.jogos == null) j.jogos = 0;
+          if (j.titular === "-" || j.titular == null) j.titular = 0;
         });
 
         criarKPIs();
-
-criarTopAmarelos();
-
-renderJogadores(
-    jogadores
-);
-
-    }
-    catch(err){
-
+        criarTopAmarelos();
+        aplicarFiltros();
+      } catch (err) {
         console.error(err);
-
-        document
-        .getElementById(
-            "listaJogadores"
-        )
-        .innerHTML =
-
-        `<div class="estat-item">
-            Erro ao carregar jogadores.json
-        </div>`;
-
+        document.getElementById("listaJogadores").innerHTML =
+          `<div class="estat-item" style="color:var(--red);">Erro ao carregar jogadores.json</div>`;
+      }
     }
 
-}
+    function escaparAspas(str) {
+      return String(str).replace(/'/g, "\\'");
+    }
 
-function criarKPIs(){
+    function criarKPIs() {
+      const topMarcadores = [...jogadores]
+        .sort((a, b) => Number(b.golos) - Number(a.golos))
+        .slice(0, 5);
 
-    const topMarcadores =
-        [...jogadores]
-
-        .sort(
-            (a,b)=>
-            Number(b.golos)
-            -
-            Number(a.golos)
-        )
-
-        .slice(0,5);
-
-    document
-    .getElementById(
-        "topMarcadores"
-    )
-    .innerHTML =
-
-    topMarcadores.map((j,i)=>`
-
-        <div class="estat-item">
-
-            <span>
-
-                <span class="rank">
-                    ${i+1}.
-                </span>
-
-                ${j.nome}
-
-            </span>
-
-            <span class="valor">
-
-                ${j.golos}
-
-            </span>
-
+      document.getElementById("topMarcadores").innerHTML = topMarcadores.map((j, i) => `
+        <div class="estat-item" onclick="abrirJogador('${escaparAspas(j.nome)}')">
+          <span><span class="rank">${i + 1}.</span> ${j.nome}</span>
+          <span class="valor">⚽ ${j.golos}</span>
         </div>
+      `).join("");
 
-    `).join("");
+      const topMinutos = [...jogadores]
+        .sort((a, b) => Number(b.minutos) - Number(a.minutos))
+        .slice(0, 5);
 
-    const topMinutos =
-        [...jogadores]
-
-        .sort(
-            (a,b)=>
-            Number(b.minutos)
-            -
-            Number(a.minutos)
-        )
-
-        .slice(0,5);
-
-    document
-    .getElementById(
-        "topMinutos"
-    )
-    .innerHTML =
-
-    topMinutos.map((j,i)=>`
-
-        <div class="estat-item">
-
-            <span>
-
-                <span class="rank">
-                    ${i+1}.
-                </span>
-
-                ${j.nome}
-
-            </span>
-
-            <span class="valor">
-
-                ${j.minutos}
-
-                min
-
-            </span>
-
+      document.getElementById("topMinutos").innerHTML = topMinutos.map((j, i) => `
+        <div class="estat-item" onclick="abrirJogador('${escaparAspas(j.nome)}')">
+          <span><span class="rank">${i + 1}.</span> ${j.nome}</span>
+          <span class="valor" style="color:var(--blue);">${j.minutos} min</span>
         </div>
+      `).join("");
+    }
 
-    `).join("");
+    function criarTopAmarelos() {
+      const topAmarelos = [...jogadores]
+        .sort((a, b) => Number(b.amarelos) - Number(a.amarelos))
+        .slice(0, 5);
 
-}
+      document.getElementById("topAmarelos").innerHTML = topAmarelos.map((j, i) => `
+        <div class="estat-item" onclick="abrirJogador('${escaparAspas(j.nome)}')">
+          <span><span class="rank">${i + 1}.</span> ${j.nome}</span>
+          <span class="valor-amarelo">🟨 ${j.amarelos}</span>
+        </div>
+      `).join("");
+    }
 
-function renderJogadores(lista){
+    function renderJogadores(lista) {
+      document.getElementById("contadorJogadores").innerText = `${lista.length} jogador(es)`;
 
-    document
-    .getElementById(
-        "listaJogadores"
-    )
-    .innerHTML =
+      if (lista.length === 0) {
+        document.getElementById("listaJogadores").innerHTML =
+          `<div style="color:var(--muted); padding:10px;">Nenhum jogador encontrado.</div>`;
+        return;
+      }
 
-    lista.map(j=>`
-
-        <div
-            class="jogador"
-            onclick="abrirJogador('${j.nome}')">
-
+      document.getElementById("listaJogadores").innerHTML = lista.map(j => {
+        const emRisco = Number(j.amarelos) >= 4;
+        return `
+          <div class="jogador" onclick="abrirJogador('${escaparAspas(j.nome)}')">
             <div class="info-jogador">
-
-                <strong>
-
-                    ${j.nome}
-
-                </strong>
-
-                <span class="posicao">
-
-                    ${j.posicao}
-
-                </span>
-
-                <span class="resumo">
-
-                    ⚽ ${j.golos}
-                    •
-                    ⏱️ ${j.minutos}
-                    •
-                    🅰️ ${j.assistencias}
-
-                </span>
-
+              <div class="nome-jog">${j.nome}</div>
+              <div class="posicao">${j.posicao || "Jogador"}</div>
+              <div class="badges-row">
+                <span class="mini-badge">⚽ ${j.golos}</span>
+                <span class="mini-badge">⏱️ ${j.minutos}'</span>
+                <span class="mini-badge">🅰️ ${j.assistencias}</span>
+                ${Number(j.amarelos) > 0 ? `<span class="mini-badge ${emRisco ? 'risco' : ''}">🟨 ${j.amarelos}</span>` : ""}
+              </div>
             </div>
-
-        </div>
-
-    `).join("");
-
-}
-
-function criarTopAmarelos(){
-
-    const topAmarelos =
-
-        [...jogadores]
-
-        .sort(
-            (a,b)=>
-            Number(b.amarelos)
-            -
-            Number(a.amarelos)
-        )
-
-        .slice(0,5);
-
-    document
-    .getElementById(
-        "topAmarelos"
-    )
-    .innerHTML =
-
-    topAmarelos.map((j,i)=>`
-
-        <div class="estat-item">
-
-            <span>
-
-                <span class="rank">
-
-                    ${i+1}.
-
-                </span>
-
-                ${j.nome}
-
-            </span>
-
-            <span
-                style="
-                    color:#facc15;
-                    font-weight:800;
-                ">
-
-                ${j.amarelos}
-
-            </span>
-
-        </div>
-
-    `).join("");
-
-}
-
-function abrirJogador(nome){
-
-    const j =
-        jogadores.find(
-            x => x.nome === nome
-        );
-
-    if(!j) return;
-
-    document
-    .getElementById(
-        "nomeJogador"
-    )
-    .innerText =
-    j.nome;
-
-    document
-    .getElementById(
-        "posicaoJogador"
-    )
-    .innerText =
-    j.posicao;
-
-    document
-    .getElementById(
-        "estatisticasDetalhe"
-    )
-    .innerHTML = `
-
-        <div class="kpi">
-            <div class="kpi-num">${j.jogos}</div>
-            <div class="kpi-label">Jogos</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.golos}</div>
-            <div class="kpi-label">Golos</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.media_golos}</div>
-            <div class="kpi-label">Média</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.titular}</div>
-            <div class="kpi-label">Titular</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.suplente}</div>
-            <div class="kpi-label">Suplente</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.minutos}</div>
-            <div class="kpi-label">Minutos</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.assistencias}</div>
-            <div class="kpi-label">Assistências</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.amarelos}</div>
-            <div class="kpi-label">Amarelos</div>
-        </div>
-
-        <div class="kpi">
-            <div class="kpi-num">${j.vermelhos}</div>
-            <div class="kpi-label">Vermelhos</div>
-        </div>
-
-    `;
-
-    document
-    .getElementById(
-        "modal"
-    )
-    .style.display =
-    "flex";
-
-}
-
-function fecharModal(){
-
-    document
-    .getElementById(
-        "modal"
-    )
-    .style.display =
-    "none";
-
-}
-
-document
-.getElementById(
-    "pesquisa"
-)
-.addEventListener(
-    "input",
-    function(){
-
-        const texto =
-            this.value
-            .toLowerCase();
-
-        const filtrados =
-            jogadores.filter(
-                j =>
-
-                j.nome
-                 .toLowerCase()
-                 .includes(texto)
-            );
-
-        renderJogadores(
-            filtrados
-        );
-
+            <span style="color:var(--muted); font-size:18px;">›</span>
+          </div>
+        `;
+      }).join("");
     }
-);
 
-carregarDados();
+    function aplicarFiltros() {
+      const texto = document.getElementById("pesquisa").value.toLowerCase().trim();
 
-</script>
+      const filtrados = jogadores.filter(j => {
+        const matchNome = (j.nome || "").toLowerCase().includes(texto);
+        if (!matchNome) return false;
 
+        if (filtroPosAtual === "TODOS") return true;
+        const pos = (j.posicao || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        const alvo = filtroPosAtual.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        return pos.includes(alvo);
+      });
+
+      renderJogadores(filtrados);
+    }
+
+    function abrirJogador(nome) {
+      const j = jogadores.find(x => x.nome === nome);
+      if (!j) return;
+
+      document.getElementById("nomeJogador").innerText = j.nome;
+      document.getElementById("posicaoJogador").innerText = j.posicao || "Jogador";
+
+      document.getElementById("estatisticasDetalhe").innerHTML = `
+        <div class="kpi"><div class="kpi-num">${j.jogos}</div><div class="kpi-label">Jogos</div></div>
+        <div class="kpi"><div class="kpi-num" style="color:var(--green)">${j.golos}</div><div class="kpi-label">Golos</div></div>
+        <div class="kpi"><div class="kpi-num" style="color:var(--gold)">${j.media_golos ?? "-"}</div><div class="kpi-label">Média Golos</div></div>
+        <div class="kpi"><div class="kpi-num">${j.titular}</div><div class="kpi-label">Titular</div></div>
+        <div class="kpi"><div class="kpi-num">${j.suplente}</div><div class="kpi-label">Suplente</div></div>
+        <div class="kpi"><div class="kpi-num" style="color:var(--blue)">${j.minutos}'</div><div class="kpi-label">Minutos</div></div>
+        <div class="kpi"><div class="kpi-num" style="color:var(--green)">${j.assistencias}</div><div class="kpi-label">Assistências</div></div>
+        <div class="kpi"><div class="kpi-num" style="color:var(--gold)">${j.amarelos}</div><div class="kpi-label">Amarelos</div></div>
+        <div class="kpi"><div class="kpi-num" style="color:var(--red)">${j.vermelhos}</div><div class="kpi-label">Vermelhos</div></div>
+      `;
+
+      document.getElementById("modal").style.display = "flex";
+    }
+
+    function fecharModal() {
+      document.getElementById("modal").style.display = "none";
+    }
+
+    function fecharModalFora(e) {
+      if (e.target.id === "modal") fecharModal();
+    }
+
+    document.getElementById("pesquisa").addEventListener("input", aplicarFiltros);
+
+    document.querySelectorAll(".filtro-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filtro-btn").forEach(b => b.classList.remove("ativo"));
+        btn.classList.add("ativo");
+        filtroPosAtual = btn.dataset.pos;
+        aplicarFiltros();
+      });
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") fecharModal();
+    });
+
+    carregarDados();
+  </script>
 </body>
 </html>
+
