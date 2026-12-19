@@ -1,647 +1,518 @@
 <!DOCTYPE html>
 <html lang="pt">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0">
-
-<title>GD Rio de Mouro</title>
-
-<style>
-
-:root{
-
-    --bg:#06111f;
-    --card:#13213a;
-    --card2:#1c2d4a;
-    --border:#2d4369;
-
-    --text:#ffffff;
-    --muted:#9fb0c9;
-
-    --green:#22c55e;
-    --yellow:#facc15;
-    --red:#ef4444;
-    --blue:#3b82f6;
-
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-
-    background:
-    radial-gradient(
-        circle at top,
-        #10203d,
-        #06111f
-    );
-
-    color:var(--text);
-
-    font-family:
-    "Segoe UI",
-    Arial,
-    sans-serif;
-
-    padding:15px;
-
-    min-height:100vh;
-
-}
-
-.container{
-
-    max-width:700px;
-    margin:auto;
-
-}
-
-.card{
-
-    background:#10203d;
-
-    border:1px solid #2e4c78;
-
-    border-radius:20px;
-
-    padding:18px;
-
-    margin-bottom:15px;
-
-    box-shadow:
-    0 8px 30px rgba(
-        0,
-        0,
-        0,
-        .35
-    );
-
-}
-
-.logo{
-
-    display:flex;
-
-    justify-content:center;
-
-    margin-bottom:15px;
-
-}
-
-.logo img{
-
-    width:130px;
-    height:130px;
-
-    object-fit:contain;
-
-    filter:
-    drop-shadow(
-        0 0 15px
-        rgba(255,255,255,.15)
-    );
-
-}
-
-.topo{
-
-    text-align:center;
-
-    background:
-    linear-gradient(
-        135deg,
-        #0f172a,
-        #1e3a8a
-    );
-
-}
-
-.subtitulo{
-
-    color:var(--muted);
-
-    margin-top:10px;
-
-    font-size:17px;
-
-}
-
-.atualizacao{
-
-    margin-top:12px;
-
-    color:var(--muted);
-
-    font-size:13px;
-
-}
-
-.titulo{
-
-    font-size:20px;
-
-    font-weight:700;
-
-    margin-bottom:15px;
-
-    text-align:center;
-
-}
-
-.posicao{
-
-    font-size:72px;
-
-    font-weight:900;
-
-    color:var(--yellow);
-
-    text-align:center;
-
-}
-
-.lugar{
-
-    text-align:center;
-
-    color:var(--muted);
-
-    font-size:16px;
-
-}
-
-.pontos{
-
-    text-align:center;
-
-    margin-top:12px;
-
-    font-size:24px;
-
-    font-weight:800;
-
-}
-
-.forma{
-
-    margin-top:20px;
-
-    display:flex;
-
-    justify-content:center;
-
-    gap:18px;
-
-}
-
-.forma-item{
-
-    text-align:center;
-
-}
-
-.forma-bola{
-
-    font-size:34px;
-
-}
-
-.forma-letra{
-
-    font-weight:bold;
-
-    margin-top:4px;
-
-}
-
-.legenda{
-
-    text-align:center;
-
-    margin-top:20px;
-
-    font-size:13px;
-
-    color:var(--muted);
-
-}
-
-.botao-menu{
-
-    width:100%;
-
-    border:none;
-
-    border-radius:18px;
-
-    padding:20px;
-
-    margin-bottom:14px;
-
-    background:
-    linear-gradient(
-        135deg,
-        #2563eb,
-        #1d4ed8
-    );
-
-    color:white;
-
-    font-size:20px;
-
-    font-weight:700;
-
-    cursor:pointer;
-
-    transition:.25s;
-
-    box-shadow:
-    0 8px 20px rgba(
-        37,
-        99,
-        235,
-        .25
-    );
-
-}
-
-.botao-menu:hover{
-
-    transform:
-    translateY(-4px);
-
-    box-shadow:
-    0 12px 28px rgba(
-        37,
-        99,
-        235,
-        .35
-    );
-
-}
-
-.botao-menu.verde{
-
-    background:
-    linear-gradient(
-        135deg,
-        #22c55e,
-        #16a34a
-    );
-
-    box-shadow:
-    0 8px 20px rgba(
-        34,
-        197,
-        94,
-        .25
-    );
-
-}
-
-.botao-menu.roxo{
-
-    background:
-    linear-gradient(
-        135deg,
-        #7c3aed,
-        #9333ea
-    );
-
-    box-shadow:
-    0 8px 20px rgba(
-        124,
-        58,
-        237,
-        .25
-    );
-
-}    
-    
-.botao-menu.amarelo{
-
-    background:
-    linear-gradient(
-        135deg,
-        #f59e0b,
-        #d97706
-    );
-
-    box-shadow:
-    0 8px 20px rgba(
-        245,
-        158,
-        11,
-        .25
-    );
-
-}
-
-.botao-menu.vermelho{
-
-    background:
-    linear-gradient(
-        135deg,
-        #ef4444,
-        #dc2626
-    );
-
-    box-shadow:
-    0 8px 20px rgba(
-        239,
-        68,
-        68,
-        .25
-    );
-
-}
-
-.rodape{
-
-    text-align:center;
-
-    color:var(--muted);
-
-    font-size:12px;
-
-}
-
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GD Rio de Mouro • Plataforma Desportiva</title>
+  <style>
+    :root {
+      --bg-deep: #050b14;
+      --bg-grad: #0c192e;
+      --card: rgba(16, 30, 54, 0.88);
+      --card-inner: #0b1526;
+      --border: rgba(56, 89, 138, 0.45);
+      --gold: #facc15;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --yellow: #eab308;
+      --red: #ef4444;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at top center, var(--bg-grad) 0%, var(--bg-deep) 75%);
+      color: var(--text);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      padding: 16px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    .topo {
+      text-align: center;
+      background: linear-gradient(145deg, #0d1b33 0%, #162e58 100%);
+      border-top: 3px solid var(--gold);
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .logo img {
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.55));
+      transition: transform 0.3s ease;
+    }
+
+    .logo img:hover {
+      transform: scale(1.04);
+    }
+
+    .clube-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid rgba(250, 204, 21, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+    }
+
+    .subtitulo {
+      color: var(--muted);
+      margin-top: 4px;
+      font-size: 14px;
+    }
+
+    .atualizacao-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 14px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.28);
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .dot-live {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+
+    .next-match-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.18), rgba(15, 23, 42, 0.9));
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .next-match-banner:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .next-match-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+      margin-bottom: 3px;
+    }
+
+    .next-match-teams {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .next-match-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .titulo-secao {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .stat-highlight {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 12px;
+      text-align: center;
+    }
+
+    .stat-highlight.pos-box {
+      border-color: rgba(250, 204, 21, 0.35);
+      background: linear-gradient(180deg, rgba(250, 204, 21, 0.08) 0%, var(--card-inner) 100%);
+    }
+
+    .stat-big {
+      font-size: 44px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--gold);
+    }
+
+    .stat-big.pts {
+      color: var(--text);
+    }
+
+    .stat-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .mini-box {
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.5);
+      border-radius: 12px;
+      padding: 8px 4px;
+      text-align: center;
+    }
+
+    .mini-val {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .mini-lbl {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .forma-wrapper {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .forma-titulo {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .forma {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .forma-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 900;
+      color: #050b14;
+    }
+
+    .forma-V { background: var(--green); box-shadow: 0 0 12px rgba(34, 197, 94, 0.4); }
+    .forma-E { background: var(--yellow); box-shadow: 0 0 12px rgba(234, 179, 8, 0.4); }
+    .forma-D { background: var(--red); color: #fff; box-shadow: 0 0 12px rgba(239, 68, 68, 0.4); }
+
+    .legenda {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .menu-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .botao-menu {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+      color: white;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      transition: transform 0.2s ease, filter 0.2s ease;
+      box-shadow: 0 6px 18px rgba(29, 78, 216, 0.25);
+    }
+
+    .botao-menu:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.08);
+    }
+
+    .btn-esq {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-icone {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .btn-titulo {
+      font-size: 17px;
+      font-weight: 800;
+      display: block;
+    }
+
+    .btn-desc {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.8);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .btn-seta {
+      font-size: 18px;
+      font-weight: 800;
+      opacity: 0.75;
+    }
+
+    .botao-menu.roxo { background: linear-gradient(135deg, #5b21b6, #7c3aed); }
+    .botao-menu.verde { background: linear-gradient(135deg, #15803d, #16a34a); }
+    .botao-menu.amarelo { background: linear-gradient(135deg, #b45309, #d97706); }
+    .botao-menu.vermelho { background: linear-gradient(135deg, #991b1b, #dc2626); }
+
+    .rodape {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 6px 0 14px;
+    }
+  </style>
 </head>
-
 <body>
-
-<div class="container">
-
-<div class="card topo">
-
-    <div class="logo">
-
-        <img
-            src="logo.png"
-            alt="GD Rio de Mouro">
-
+  <div class="container">
+    <div class="card topo">
+      <div class="logo">
+        <img src="logo.png" alt="GD Rio de Mouro">
+      </div>
+      <div class="clube-tag">Época 2026/2027 • CD III Divisão</div>
+      <h1>GD RIO DE MOURO</h1>
+      <div class="subtitulo">Plataforma de Gestão Desportiva</div>
+      <div class="atualizacao-pill">
+        <span class="dot-live"></span>
+        <span id="atualizacao_topo">A carregar dados...</span>
+      </div>
     </div>
 
-    <h1>
-
-        GD RIO DE MOURO
-
-    </h1>
-
-    <div class="subtitulo">
-
-        Plataforma de Gestão Desportiva
-
+    <div id="banner_proximo" class="next-match-banner" onclick="location.href='dashboard.html'" style="display:none;">
+      <div>
+        <div class="next-match-label">⚡ Próximo Compromisso</div>
+        <div id="prox_equipas" class="next-match-teams"></div>
+        <div id="prox_meta" class="next-match-meta"></div>
+      </div>
+      <div style="font-size:20px; color:var(--gold);">➔</div>
     </div>
 
-    <div
-        id="atualizacao_topo"
-        class="atualizacao">
-
-        A carregar...
-
+    <div class="card">
+      <div class="titulo-secao">📊 Resumo da Época</div>
+      <div id="resumo" style="text-align:center; color:var(--muted);">A carregar...</div>
     </div>
+    <div class="card">
+      <div class="menu-lista">
+        <button class="botao-menu" onclick="location.href='dashboard.html'">
+          <span class="btn-esq">
+            <span class="btn-icone">⚽</span>
+            <span>
+              <span class="btn-titulo">Próximo Jogo</span>
+              <span class="btn-desc">Ficha do adversário, castigos, nomeação e classificação</span>
+            </span>
+          </span>
+          <span class="btn-seta">›</span>
+        </button>
 
-</div>
+        <button class="botao-menu roxo" onclick="location.href='analise.html'">
+          <span class="btn-esq">
+            <span class="btn-icone">🧠</span>
+            <span>
+              <span class="btn-titulo">Sala de Análise</span>
+              <span class="btn-desc">Relatórios táticos, observação e análise de jogo</span>
+            </span>
+          </span>
+          <span class="btn-seta">›</span>
+        </button>
 
-<div class="card">
+        <button class="botao-menu verde" onclick="location.href='estatisticas.html'">
+          <span class="btn-esq">
+            <span class="btn-icone">📊</span>
+            <span>
+              <span class="btn-titulo">Estatísticas Individuais</span>
+              <span class="btn-desc">Minutos, golos, assistências e disciplina por jogador</span>
+            </span>
+          </span>
+          <span class="btn-seta">›</span>
+        </button>
 
-    <div class="titulo">
+        <button class="botao-menu amarelo" onclick="location.href='estatisticas-equipa.html'">
+          <span class="btn-esq">
+            <span class="btn-icone">📈</span>
+            <span>
+              <span class="btn-titulo">Estatísticas Época</span>
+              <span class="btn-desc">Rendimento coletivo, golos marcados/sofridos e séries</span>
+            </span>
+          </span>
+          <span class="btn-seta">›</span>
+        </button>
 
-        📊 Resumo da Época
-
+        <button class="botao-menu vermelho" onclick="location.href='mister.html'">
+          <span class="btn-esq">
+            <span class="btn-icone">🧑‍🏫</span>
+            <span>
+              <span class="btn-titulo">Área Técnica</span>
+              <span class="btn-desc">Gestão de plantel, cartões em risco e histórico de árbitros</span>
+            </span>
+          </span>
+          <span class="btn-seta">›</span>
+        </button>
+      </div>
     </div>
-
-    <div id="resumo">
-
-        A carregar...
-
-    </div>
-
-</div>
-
-<div class="card">
-
-    <button
-        class="botao-menu"
-        onclick="location.href='dashboard.html'">
-
-        ⚽ Próximo Jogo
-
-    </button>
-
-    <button
-    class="botao-menu roxo"
-    onclick="location.href='analise.html'">
-
-    🧠 Sala de Análise
-
-</button>
-
-    <button
-        class="botao-menu verde"
-        onclick="location.href='estatisticas.html'">
-
-        📊 Estatísticas Individuais
-
-    </button>
-
-    <button
-        class="botao-menu amarelo"
-        onclick="location.href='estatisticas-equipa.html'">
-
-        📈 Estatísticas Época
-
-    </button>
-
-    <button
-        class="botao-menu vermelho"
-        onclick="location.href='mister.html'">
-
-        🧑‍🏫 Área Técnica
-
-    </button>
-
-</div>
-
-<div class="card">
 
     <div class="rodape">
-
-        <span id="atualizacao">
-
-            GD Rio de Mouro
-
-        </span>
-
+      <span id="atualizacao">GD Rio de Mouro • Departamento Técnico</span>
     </div>
+  </div>
 
-</div>
+  <script>
+    async function carregarDados() {
+      try {
+        const resp = await fetch('./dashboard_data.json?t=' + Date.now());
+        const data = await resp.json();
 
-</div>
-
-<script>
-
-async function carregarDados(){
-
-    try{
-
-        const resp =
-            await fetch(
-                './dashboard_data.json?t='
-                + Date.now()
-            );
-
-        const data =
-            await resp.json();
-
-        const r =
-            data.resumo_epoca;
-
-        const forma =
-            data.forma || [];
-
-        const simbolos = {
-
-            V:"🟢",
-            E:"🟡",
-            D:"🔴"
-
-        };
+        const r = data.resumo_epoca || {};
+        const forma = data.forma || [];
 
         let formaHtml = "";
-
-        forma.forEach(x=>{
-
-            formaHtml += `
-
-            <div class="forma-item">
-
-                <div class="forma-bola">
-
-                    ${simbolos[x] || "⚪"}
-
-                </div>
-
-                <div class="forma-letra">
-
-                    ${x}
-
-                </div>
-
-            </div>
-
-            `;
-
+        forma.forEach(x => {
+          const classe = ["V", "E", "D"].includes(x) ? `forma-${x}` : "";
+          formaHtml += `<div class="forma-badge ${classe}">${x}</div>`;
         });
 
-        document
-        .getElementById(
-            "resumo"
-        )
-        .innerHTML = `
+        document.getElementById("resumo").innerHTML = `
+          <div class="hero-stats">
+            <div class="stat-highlight pos-box">
+              <div class="stat-big">${r.posicao ?? "-"}º</div>
+              <div class="stat-label">Lugar Atual</div>
+            </div>
+            <div class="stat-highlight">
+              <div class="stat-big pts">${r.pontos ?? "-"}</div>
+              <div class="stat-label">Pontos Conquistados</div>
+            </div>
+          </div>
 
-        <div class="posicao">
+          <div class="mini-grid">
+            <div class="mini-box"><div class="mini-val">${r.j ?? "-"}</div><div class="mini-lbl">JOGOS</div></div>
+            <div class="mini-box"><div class="mini-val" style="color:var(--green)">${r.v ?? "-"}</div><div class="mini-lbl">VITÓRIAS</div></div>
+            <div class="mini-box"><div class="mini-val" style="color:var(--yellow)">${r.e ?? "-"}</div><div class="mini-lbl">EMPATES</div></div>
+            <div class="mini-box"><div class="mini-val" style="color:var(--red)">${r.d ?? "-"}</div><div class="mini-lbl">DERROTAS</div></div>
+            <div class="mini-box"><div class="mini-val">${r.gm ?? 0}:${r.gs ?? 0}</div><div class="mini-lbl">GOLOS</div></div>
+          </div>
 
-            ${r.posicao}º
-
-        </div>
-
-        <div class="lugar">
-
-            Lugar Atual
-
-        </div>
-
-        <div class="pontos">
-
-            🏆 ${r.pontos} pontos
-
-        </div>
-
-        <div class="forma">
-
-            ${formaHtml}
-
-        </div>
-
-        <div class="legenda">
-
-            V = Vitória • E = Empate • D = Derrota
-
-        </div>
-
+          <div class="forma-wrapper">
+            <div class="forma-titulo">Últimos 5 Jogos</div>
+            <div class="forma">${formaHtml || "Sem registo"}</div>
+            <div class="legenda">V = Vitória • E = Empate • D = Derrota</div>
+          </div>
         `;
 
-        if(
-            data.ultima_atualizacao
-        ){
-
-            document
-            .getElementById(
-                "atualizacao"
-            )
-            .innerHTML =
-
-            "Atualizado: "
-            +
-            data.ultima_atualizacao;
-
-            document
-            .getElementById(
-                "atualizacao_topo"
-            )
-            .innerHTML =
-
-            "Atualizado: "
-            +
-            data.ultima_atualizacao;
-
+        const prox = data.seniores && data.seniores.proximo_jogo;
+        if (prox && prox.casa && prox.fora) {
+          document.getElementById("banner_proximo").style.display = "flex";
+          document.getElementById("prox_equipas").textContent = `${prox.casa} vs ${prox.fora}`;
+          const infoEstadio = prox.estadio ? ` • ${prox.estadio}` : "";
+          document.getElementById("prox_meta").textContent = `📅 ${prox.data} às ${prox.hora}${infoEstadio}`;
         }
 
-    }
-    catch(err){
-
-        console.log(err);
-
-        document
-        .getElementById(
-            "resumo"
-        )
-        .innerHTML =
-
-        `
-        <div
-            style="
-            text-align:center;
-            color:#ef4444;
-            ">
-
-            Erro ao carregar
-            dados da época.
-
-        </div>
-        `;
-
+        if (data.ultima_atualizacao) {
+          document.getElementById("atualizacao").textContent = "GD Rio de Mouro • Atualizado em " + data.ultima_atualizacao;
+          document.getElementById("atualizacao_topo").textContent = "Atualizado: " + data.ultima_atualizacao;
+        }
+      } catch (err) {
+        console.error(err);
+        document.getElementById("resumo").innerHTML = `<div style="text-align:center; color:#ef4444; padding:12px;">Erro ao carregar dados da época.</div>`;
+      }
     }
 
-}
-
-carregarDados();
-
-</script>
-
+    carregarDados();
+  </script>
 </body>
-
 </html>
