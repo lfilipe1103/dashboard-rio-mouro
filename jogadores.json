@@ -33,7 +33,7 @@
         "media_golos": "0.42",
         "titular": "12",
         "suplente": "-",
-        "minutos": "962",
+        "minutos": "963",
         "amarelos": "3",
         "assistencias": "-",
         "vermelhos": "-"
@@ -98,7 +98,7 @@
         "media_golos": "0.36",
         "titular": "6",
         "suplente": "5",
-        "minutos": "494",
+        "minutos": "493",
         "amarelos": "-",
         "assistencias": "-",
         "vermelhos": "-"
@@ -273,6 +273,19 @@
         "vermelhos": "-"
     },
     {
+        "nome": "David Sousa",
+        "posicao": "Avançado",
+        "jogos": "4",
+        "golos": "0",
+        "media_golos": "0.00",
+        "titular": "1",
+        "suplente": "3",
+        "minutos": "94",
+        "amarelos": "-",
+        "assistencias": "-",
+        "vermelhos": "-"
+    },
+    {
         "nome": "Vítor Rodrigues",
         "posicao": "Defesa",
         "jogos": "3",
@@ -299,19 +312,6 @@
         "vermelhos": "-"
     },
     {
-        "nome": "David Sousa",
-        "posicao": "Avançado",
-        "jogos": "3",
-        "golos": "0",
-        "media_golos": "0.00",
-        "titular": "1",
-        "suplente": "2",
-        "minutos": "88",
-        "amarelos": "-",
-        "assistencias": "-",
-        "vermelhos": "-"
-    },
-    {
         "nome": "Filipe Pereira",
         "posicao": "Guarda Redes",
         "jogos": "2",
@@ -320,6 +320,19 @@
         "titular": "2",
         "suplente": "-",
         "minutos": "210",
+        "amarelos": "-",
+        "assistencias": "-",
+        "vermelhos": "-"
+    },
+    {
+        "nome": "Rafael Prazeres",
+        "posicao": "Médio",
+        "jogos": "1",
+        "golos": "0",
+        "media_golos": "0.00",
+        "titular": "1",
+        "suplente": "-",
+        "minutos": "84",
         "amarelos": "-",
         "assistencias": "-",
         "vermelhos": "-"

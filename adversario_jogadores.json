@@ -2,92 +2,105 @@
     "adversario": "Vila Verde",
     "id": "36531",
     "slug": "vila-verde",
-    "total_jogadores": 36,
-    "perfil_equipa": "Dependente do Melhor Marcador",
+    "total_jogadores": 37,
+    "perfil_equipa": "Equipa Equilibrada",
     "setor_forte": "Defesa",
     "setor_fraco": "Guarda Redes",
     "indice_perigo": {
-        "ataque": 8,
+        "ataque": 9,
         "disciplina": 10,
         "dependencia": 3,
         "geral": 6
     },
     "melhor_marcador": {
-        "nome": "Fábio Carrega",
+        "nome": "Martim Sousa",
         "posicao": "Avançado",
-        "jogos": "9",
+        "jogos": "11",
         "golos": "4",
-        "media_golos": "0.44",
-        "titular": "7",
-        "suplente": "2",
-        "minutos": "677",
-        "amarelos": "4",
+        "media_golos": "0.36",
+        "titular": "10",
+        "suplente": "1",
+        "minutos": "732",
+        "amarelos": "-",
         "assistencias": "-",
         "vermelhos": "-"
     },
     "mais_utilizado": {
-        "nome": "Nuno Silva",
+        "nome": "Daniel Mendes",
         "posicao": "Defesa",
-        "jogos": "8",
+        "jogos": "10",
         "golos": "0",
         "media_golos": "0.00",
-        "titular": "8",
-        "suplente": "-",
-        "minutos": "720",
+        "titular": "9",
+        "suplente": "1",
+        "minutos": "806",
         "amarelos": "1",
         "assistencias": "-",
         "vermelhos": "-"
     },
     "mais_amarelos": {
-        "nome": "Fábio Carrega",
+        "nome": "Daniel Segundo",
         "posicao": "Avançado",
-        "jogos": "9",
-        "golos": "4",
-        "media_golos": "0.44",
-        "titular": "7",
-        "suplente": "2",
-        "minutos": "677",
-        "amarelos": "4",
+        "jogos": "10",
+        "golos": "0",
+        "media_golos": "0.00",
+        "titular": "5",
+        "suplente": "5",
+        "minutos": "517",
+        "amarelos": "5",
         "assistencias": "-",
         "vermelhos": "-"
     },
     "top_golos": [
         {
-            "nome": "Fábio Carrega",
+            "nome": "Martim Sousa",
             "posicao": "Avançado",
-            "jogos": "9",
+            "jogos": "11",
             "golos": "4",
-            "media_golos": "0.44",
-            "titular": "7",
-            "suplente": "2",
-            "minutos": "677",
-            "amarelos": "4",
+            "media_golos": "0.36",
+            "titular": "10",
+            "suplente": "1",
+            "minutos": "732",
+            "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
-            "nome": "Martim Sousa",
+            "nome": "Fábio Carrega",
             "posicao": "Avançado",
             "jogos": "10",
             "golos": "4",
             "media_golos": "0.40",
-            "titular": "9",
-            "suplente": "1",
-            "minutos": "642",
-            "amarelos": "-",
+            "titular": "8",
+            "suplente": "2",
+            "minutos": "722",
+            "amarelos": "4",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
             "nome": "Rodrigo Verissimo",
             "posicao": "Médio",
-            "jogos": "9",
+            "jogos": "10",
             "golos": "2",
-            "media_golos": "0.22",
+            "media_golos": "0.20",
             "titular": "4",
-            "suplente": "5",
-            "minutos": "427",
-            "amarelos": "2",
+            "suplente": "6",
+            "minutos": "447",
+            "amarelos": "3",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Luis Rodrigues",
+            "posicao": "Defesa",
+            "jogos": "7",
+            "golos": "1",
+            "media_golos": "0.14",
+            "titular": "7",
+            "suplente": "-",
+            "minutos": "570",
+            "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         },
@@ -103,22 +116,48 @@
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
-        },
-        {
-            "nome": "Luis Rodrigues",
-            "posicao": "Defesa",
-            "jogos": "6",
-            "golos": "1",
-            "media_golos": "0.17",
-            "titular": "6",
-            "suplente": "-",
-            "minutos": "480",
-            "amarelos": "1",
-            "assistencias": "-",
-            "vermelhos": "-"
         }
     ],
     "top_minutos": [
+        {
+            "nome": "Daniel Mendes",
+            "posicao": "Defesa",
+            "jogos": "10",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "9",
+            "suplente": "1",
+            "minutos": "806",
+            "amarelos": "1",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Martim Sousa",
+            "posicao": "Avançado",
+            "jogos": "11",
+            "golos": "4",
+            "media_golos": "0.36",
+            "titular": "10",
+            "suplente": "1",
+            "minutos": "732",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Fábio Carrega",
+            "posicao": "Avançado",
+            "jogos": "10",
+            "golos": "4",
+            "media_golos": "0.40",
+            "titular": "8",
+            "suplente": "2",
+            "minutos": "722",
+            "amarelos": "4",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
         {
             "nome": "Nuno Silva",
             "posicao": "Defesa",
@@ -133,53 +172,14 @@
             "vermelhos": "-"
         },
         {
-            "nome": "Daniel Mendes",
-            "posicao": "Defesa",
-            "jogos": "9",
+            "nome": "Matias Melo",
+            "posicao": "Guarda Redes",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
             "titular": "8",
-            "suplente": "1",
-            "minutos": "716",
-            "amarelos": "1",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Fábio Carrega",
-            "posicao": "Avançado",
-            "jogos": "9",
-            "golos": "4",
-            "media_golos": "0.44",
-            "titular": "7",
-            "suplente": "2",
-            "minutos": "677",
-            "amarelos": "4",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Martim Sousa",
-            "posicao": "Avançado",
-            "jogos": "10",
-            "golos": "4",
-            "media_golos": "0.40",
-            "titular": "9",
-            "suplente": "1",
-            "minutos": "642",
-            "amarelos": "-",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Matias Melo",
-            "posicao": "Guarda Redes",
-            "jogos": "7",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "7",
             "suplente": "-",
-            "minutos": "630",
+            "minutos": "720",
             "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
@@ -187,27 +187,27 @@
     ],
     "top_amarelos": [
         {
-            "nome": "Fábio Carrega",
+            "nome": "Daniel Segundo",
             "posicao": "Avançado",
-            "jogos": "9",
-            "golos": "4",
-            "media_golos": "0.44",
-            "titular": "7",
-            "suplente": "2",
-            "minutos": "677",
-            "amarelos": "4",
+            "jogos": "10",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "5",
+            "suplente": "5",
+            "minutos": "517",
+            "amarelos": "5",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
-            "nome": "Daniel Segundo",
+            "nome": "Fábio Carrega",
             "posicao": "Avançado",
-            "jogos": "9",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "5",
-            "suplente": "4",
-            "minutos": "472",
+            "jogos": "10",
+            "golos": "4",
+            "media_golos": "0.40",
+            "titular": "8",
+            "suplente": "2",
+            "minutos": "722",
             "amarelos": "4",
             "assistencias": "-",
             "vermelhos": "-"
@@ -215,12 +215,25 @@
         {
             "nome": "Miguel Baptista",
             "posicao": "Médio",
-            "jogos": "5",
+            "jogos": "6",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "4",
+            "titular": "5",
             "suplente": "1",
-            "minutos": "393",
+            "minutos": "483",
+            "amarelos": "3",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Rodrigo Verissimo",
+            "posicao": "Médio",
+            "jogos": "10",
+            "golos": "2",
+            "media_golos": "0.20",
+            "titular": "4",
+            "suplente": "6",
+            "minutos": "447",
             "amarelos": "3",
             "assistencias": "-",
             "vermelhos": "-"
@@ -237,37 +250,37 @@
             "amarelos": "2",
             "assistencias": "-",
             "vermelhos": "-"
-        },
-        {
-            "nome": "Rodrigo Verissimo",
-            "posicao": "Médio",
-            "jogos": "9",
-            "golos": "2",
-            "media_golos": "0.22",
-            "titular": "4",
-            "suplente": "5",
-            "minutos": "427",
-            "amarelos": "2",
-            "assistencias": "-",
-            "vermelhos": "-"
         }
     ],
     "onze_provavel": {
-        "esquema": "4-2-4",
+        "esquema": "4-3-3",
         "gr": {
             "nome": "Matias Melo",
             "posicao": "Guarda Redes",
-            "jogos": "7",
+            "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "7",
+            "titular": "8",
             "suplente": "-",
-            "minutos": "630",
+            "minutos": "720",
             "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
         },
         "defesas": [
+            {
+                "nome": "Daniel Mendes",
+                "posicao": "Defesa",
+                "jogos": "10",
+                "golos": "0",
+                "media_golos": "0.00",
+                "titular": "9",
+                "suplente": "1",
+                "minutos": "806",
+                "amarelos": "1",
+                "assistencias": "-",
+                "vermelhos": "-"
+            },
             {
                 "nome": "Nuno Silva",
                 "posicao": "Defesa",
@@ -282,27 +295,14 @@
                 "vermelhos": "-"
             },
             {
-                "nome": "Daniel Mendes",
-                "posicao": "Defesa",
-                "jogos": "9",
-                "golos": "0",
-                "media_golos": "0.00",
-                "titular": "8",
-                "suplente": "1",
-                "minutos": "716",
-                "amarelos": "1",
-                "assistencias": "-",
-                "vermelhos": "-"
-            },
-            {
                 "nome": "Luis Rodrigues",
                 "posicao": "Defesa",
-                "jogos": "6",
+                "jogos": "7",
                 "golos": "1",
-                "media_golos": "0.17",
-                "titular": "6",
+                "media_golos": "0.14",
+                "titular": "7",
                 "suplente": "-",
-                "minutos": "480",
+                "minutos": "570",
                 "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -310,12 +310,12 @@
             {
                 "nome": "Guilherme Pires",
                 "posicao": "Defesa",
-                "jogos": "8",
+                "jogos": "9",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "5",
+                "titular": "6",
                 "suplente": "3",
-                "minutos": "497",
+                "minutos": "587",
                 "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -338,13 +338,26 @@
             {
                 "nome": "Nasir Sanhá",
                 "posicao": "Médio",
-                "jogos": "7",
+                "jogos": "8",
                 "golos": "0",
                 "media_golos": "0.00",
-                "titular": "5",
+                "titular": "6",
                 "suplente": "2",
-                "minutos": "442",
+                "minutos": "532",
                 "amarelos": "-",
+                "assistencias": "-",
+                "vermelhos": "-"
+            },
+            {
+                "nome": "Titov Gomes",
+                "posicao": "Médio",
+                "jogos": "6",
+                "golos": "1",
+                "media_golos": "0.17",
+                "titular": "6",
+                "suplente": "-",
+                "minutos": "475",
+                "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "-"
             }
@@ -353,12 +366,12 @@
             {
                 "nome": "Martim Sousa",
                 "posicao": "Avançado",
-                "jogos": "10",
+                "jogos": "11",
                 "golos": "4",
-                "media_golos": "0.40",
-                "titular": "9",
+                "media_golos": "0.36",
+                "titular": "10",
                 "suplente": "1",
-                "minutos": "642",
+                "minutos": "732",
                 "amarelos": "-",
                 "assistencias": "-",
                 "vermelhos": "-"
@@ -366,39 +379,26 @@
             {
                 "nome": "Fábio Carrega",
                 "posicao": "Avançado",
-                "jogos": "9",
+                "jogos": "10",
                 "golos": "4",
-                "media_golos": "0.44",
-                "titular": "7",
+                "media_golos": "0.40",
+                "titular": "8",
                 "suplente": "2",
-                "minutos": "677",
+                "minutos": "722",
                 "amarelos": "4",
-                "assistencias": "-",
-                "vermelhos": "-"
-            },
-            {
-                "nome": "Gerson Oularé",
-                "posicao": "Avançado",
-                "jogos": "9",
-                "golos": "0",
-                "media_golos": "0.00",
-                "titular": "5",
-                "suplente": "4",
-                "minutos": "496",
-                "amarelos": "1",
                 "assistencias": "-",
                 "vermelhos": "-"
             },
             {
                 "nome": "Daniel Segundo",
                 "posicao": "Avançado",
-                "jogos": "9",
+                "jogos": "10",
                 "golos": "0",
                 "media_golos": "0.00",
                 "titular": "5",
-                "suplente": "4",
-                "minutos": "472",
-                "amarelos": "4",
+                "suplente": "5",
+                "minutos": "517",
+                "amarelos": "5",
                 "assistencias": "-",
                 "vermelhos": "-"
             }
@@ -407,43 +407,63 @@
     "jogadores_chave": [
         {
             "tipo": "Melhor Marcador",
-            "nome": "Fábio Carrega",
+            "nome": "Martim Sousa",
             "valor": "4"
         },
         {
             "tipo": "Mais Utilizado",
-            "nome": "Nuno Silva",
-            "valor": "720"
+            "nome": "Daniel Mendes",
+            "valor": "806"
         },
         {
             "tipo": "Mais Amarelos",
-            "nome": "Fábio Carrega",
-            "valor": "4"
+            "nome": "Daniel Segundo",
+            "valor": "5"
         }
     ],
     "jogadores_a_condicionar": [
         {
-            "nome": "Nuno Silva",
-            "posicao": "Defesa"
-        },
-        {
             "nome": "Daniel Mendes",
             "posicao": "Defesa"
-        },
-        {
-            "nome": "Fábio Carrega",
-            "posicao": "Avançado"
         },
         {
             "nome": "Martim Sousa",
             "posicao": "Avançado"
         },
         {
+            "nome": "Fábio Carrega",
+            "posicao": "Avançado"
+        },
+        {
+            "nome": "Nuno Silva",
+            "posicao": "Defesa"
+        },
+        {
             "nome": "Matias Melo",
             "posicao": "Guarda Redes"
         },
         {
+            "nome": "Guilherme Pires",
+            "posicao": "Defesa"
+        },
+        {
+            "nome": "Luis Rodrigues",
+            "posicao": "Defesa"
+        },
+        {
             "nome": "Simão Moreira",
+            "posicao": "Médio"
+        },
+        {
+            "nome": "Nasir Sanhá",
+            "posicao": "Médio"
+        },
+        {
+            "nome": "Daniel Segundo",
+            "posicao": "Avançado"
+        },
+        {
+            "nome": "Bernardo Fernandes",
             "posicao": "Médio"
         },
         {
@@ -453,12 +473,12 @@
     ],
     "armas_ofensivas": [
         {
-            "nome": "Fábio Carrega",
+            "nome": "Martim Sousa",
             "golos": "4",
             "motivo": "Produção ofensiva relevante"
         },
         {
-            "nome": "Martim Sousa",
+            "nome": "Fábio Carrega",
             "golos": "4",
             "motivo": "Produção ofensiva relevante"
         },
@@ -482,23 +502,22 @@
         "Possui uma referência ofensiva clara."
     ],
     "pontos_fracos": [
-        "Dependência ofensiva do melhor marcador.",
         "Poucas soluções produtivas vindas do banco."
     ],
     "alertas": [
-        "Fábio Carrega soma 4 golos.",
         "Martim Sousa soma 4 golos.",
+        "Fábio Carrega soma 4 golos.",
         "Rodrigo Verissimo soma 2 golos.",
+        "Daniel Segundo acumula 5 amarelos.",
         "Fábio Carrega acumula 4 amarelos.",
-        "Daniel Segundo acumula 4 amarelos.",
         "Miguel Baptista acumula 3 amarelos.",
+        "Rodrigo Verissimo acumula 3 amarelos.",
         "Simão Moreira acumula 2 amarelos.",
-        "Rodrigo Verissimo acumula 2 amarelos.",
-        "Martim Sousa apresenta elevada eficácia por minuto jogado."
+        "Fábio Carrega apresenta elevada eficácia por minuto jogado."
     ],
     "recomendacoes": [
-        "Condicionar Fábio Carrega na zona de finalização.",
-        "Monitorizar Nuno Silva porque é peça central da equipa.",
+        "Condicionar Martim Sousa na zona de finalização.",
+        "Monitorizar Daniel Mendes porque é peça central da equipa.",
         "Atenção ao impacto das substituições ofensivas.",
         "Evitar foco excessivo num único jogador adversário."
     ],
@@ -506,12 +525,50 @@
         "Distribuição ofensiva por vários jogadores.",
         "Núcleo titular muito estável.",
         "Possui uma referência ofensiva clara.",
-        "Dependência ofensiva do melhor marcador.",
         "Poucas soluções produtivas vindas do banco.",
-        "Fábio Carrega é a principal referência ofensiva.",
+        "Martim Sousa é a principal referência ofensiva.",
         "Diogo Gomes destaca-se pela eficácia quando entra."
     ],
     "jogadores": [
+        {
+            "nome": "Daniel Mendes",
+            "posicao": "Defesa",
+            "jogos": "10",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "9",
+            "suplente": "1",
+            "minutos": "806",
+            "amarelos": "1",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Martim Sousa",
+            "posicao": "Avançado",
+            "jogos": "11",
+            "golos": "4",
+            "media_golos": "0.36",
+            "titular": "10",
+            "suplente": "1",
+            "minutos": "732",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Fábio Carrega",
+            "posicao": "Avançado",
+            "jogos": "10",
+            "golos": "4",
+            "media_golos": "0.40",
+            "titular": "8",
+            "suplente": "2",
+            "minutos": "722",
+            "amarelos": "4",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
         {
             "nome": "Nuno Silva",
             "posicao": "Defesa",
@@ -526,54 +583,41 @@
             "vermelhos": "-"
         },
         {
-            "nome": "Daniel Mendes",
+            "nome": "Matias Melo",
+            "posicao": "Guarda Redes",
+            "jogos": "8",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "8",
+            "suplente": "-",
+            "minutos": "720",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Guilherme Pires",
             "posicao": "Defesa",
             "jogos": "9",
             "golos": "0",
             "media_golos": "0.00",
-            "titular": "8",
-            "suplente": "1",
-            "minutos": "716",
+            "titular": "6",
+            "suplente": "3",
+            "minutos": "587",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
-            "nome": "Fábio Carrega",
-            "posicao": "Avançado",
-            "jogos": "9",
-            "golos": "4",
-            "media_golos": "0.44",
-            "titular": "7",
-            "suplente": "2",
-            "minutos": "677",
-            "amarelos": "4",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Martim Sousa",
-            "posicao": "Avançado",
-            "jogos": "10",
-            "golos": "4",
-            "media_golos": "0.40",
-            "titular": "9",
-            "suplente": "1",
-            "minutos": "642",
-            "amarelos": "-",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Matias Melo",
-            "posicao": "Guarda Redes",
+            "nome": "Luis Rodrigues",
+            "posicao": "Defesa",
             "jogos": "7",
-            "golos": "0",
-            "media_golos": "0.00",
+            "golos": "1",
+            "media_golos": "0.14",
             "titular": "7",
             "suplente": "-",
-            "minutos": "630",
-            "amarelos": "-",
+            "minutos": "570",
+            "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         },
@@ -591,15 +635,41 @@
             "vermelhos": "-"
         },
         {
-            "nome": "Guilherme Pires",
-            "posicao": "Defesa",
+            "nome": "Nasir Sanhá",
+            "posicao": "Médio",
             "jogos": "8",
             "golos": "0",
             "media_golos": "0.00",
+            "titular": "6",
+            "suplente": "2",
+            "minutos": "532",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Daniel Segundo",
+            "posicao": "Avançado",
+            "jogos": "10",
+            "golos": "0",
+            "media_golos": "0.00",
             "titular": "5",
-            "suplente": "3",
-            "minutos": "497",
-            "amarelos": "1",
+            "suplente": "5",
+            "minutos": "517",
+            "amarelos": "5",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Bernardo Fernandes",
+            "posicao": "Médio",
+            "jogos": "9",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "5",
+            "suplente": "4",
+            "minutos": "516",
+            "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
         },
@@ -617,95 +687,56 @@
             "vermelhos": "-"
         },
         {
-            "nome": "Luis Rodrigues",
-            "posicao": "Defesa",
+            "nome": "Miguel Baptista",
+            "posicao": "Médio",
             "jogos": "6",
-            "golos": "1",
-            "media_golos": "0.17",
-            "titular": "6",
-            "suplente": "-",
-            "minutos": "480",
-            "amarelos": "1",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Daniel Segundo",
-            "posicao": "Avançado",
-            "jogos": "9",
             "golos": "0",
             "media_golos": "0.00",
             "titular": "5",
-            "suplente": "4",
-            "minutos": "472",
-            "amarelos": "4",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Nasir Sanhá",
-            "posicao": "Médio",
-            "jogos": "7",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "5",
-            "suplente": "2",
-            "minutos": "442",
-            "amarelos": "-",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Rodrigo Verissimo",
-            "posicao": "Médio",
-            "jogos": "9",
-            "golos": "2",
-            "media_golos": "0.22",
-            "titular": "4",
-            "suplente": "5",
-            "minutos": "427",
-            "amarelos": "2",
-            "assistencias": "-",
-            "vermelhos": "-"
-        },
-        {
-            "nome": "Bernardo Fernandes",
-            "posicao": "Médio",
-            "jogos": "8",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "4",
-            "suplente": "4",
-            "minutos": "426",
-            "amarelos": "-",
+            "suplente": "1",
+            "minutos": "483",
+            "amarelos": "3",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
             "nome": "Titov Gomes",
             "posicao": "Médio",
-            "jogos": "5",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "5",
+            "jogos": "6",
+            "golos": "1",
+            "media_golos": "0.17",
+            "titular": "6",
             "suplente": "-",
-            "minutos": "405",
+            "minutos": "475",
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
         },
         {
-            "nome": "Miguel Baptista",
+            "nome": "Rodrigo Verissimo",
             "posicao": "Médio",
+            "jogos": "10",
+            "golos": "2",
+            "media_golos": "0.20",
+            "titular": "4",
+            "suplente": "6",
+            "minutos": "447",
+            "amarelos": "3",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Giovanni Cardoso",
+            "posicao": "Defesa",
             "jogos": "5",
             "golos": "0",
             "media_golos": "0.00",
             "titular": "4",
             "suplente": "1",
-            "minutos": "393",
-            "amarelos": "3",
+            "minutos": "381",
+            "amarelos": "1",
             "assistencias": "-",
-            "vermelhos": "-"
+            "vermelhos": "1"
         },
         {
             "nome": "Denis Moniz",
@@ -719,19 +750,6 @@
             "amarelos": "1",
             "assistencias": "-",
             "vermelhos": "-"
-        },
-        {
-            "nome": "Giovanni Cardoso",
-            "posicao": "Defesa",
-            "jogos": "4",
-            "golos": "0",
-            "media_golos": "0.00",
-            "titular": "3",
-            "suplente": "1",
-            "minutos": "306",
-            "amarelos": "1",
-            "assistencias": "-",
-            "vermelhos": "1"
         },
         {
             "nome": "Diogo Gomes",
@@ -749,12 +767,12 @@
         {
             "nome": "Diogo Carrapico",
             "posicao": "Defesa",
-            "jogos": "5",
+            "jogos": "6",
             "golos": "0",
             "media_golos": "0.00",
             "titular": "1",
-            "suplente": "4",
-            "minutos": "128",
+            "suplente": "5",
+            "minutos": "143",
             "amarelos": "-",
             "assistencias": "-",
             "vermelhos": "-"
@@ -970,6 +988,19 @@
         {
             "nome": "Eduardo Silva",
             "posicao": "Defesa",
+            "jogos": "0",
+            "golos": "0",
+            "media_golos": "0.00",
+            "titular": "-",
+            "suplente": "-",
+            "minutos": "-",
+            "amarelos": "-",
+            "assistencias": "-",
+            "vermelhos": "-"
+        },
+        {
+            "nome": "Pedro Sousa",
+            "posicao": "Guarda Redes",
             "jogos": "0",
             "golos": "0",
             "media_golos": "0.00",
