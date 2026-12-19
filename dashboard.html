@@ -1,1088 +1,582 @@
 <!DOCTYPE html>
 <html lang="pt">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0">
-
-<title>
-    Dashboard Rio de Mouro
-</title>
-
-<style>
-
-:root{
-
-    --bg:#050505;
-
-    --card:#13213a;
-
-    --card2:#223758;
-
-    --border:#32496f;
-
-    --gold:#ffd700;
-
-    --green:#22c55e;
-
-    --yellow:#facc15;
-
-    --red:#ef4444;
-
-    --blue:#3b82f6;
-
-}
-
-*{
-
-    margin:0;
-    padding:0;
-
-    box-sizing:border-box;
-
-}
-
-body{
-
-    background:
-    radial-gradient(
-        circle at top,
-        #12203a,
-        #050505
-    );
-
-    color:white;
-
-    font-family:
-    "Segoe UI",
-    Arial,
-    sans-serif;
-
-    padding:15px;
-
-}
-
-.container{
-
-    max-width:900px;
-
-    margin:auto;
-
-}
-
-.card{
-
-    background:
-    linear-gradient(
-        180deg,
-        #13213a,
-        #1d2f4d
-    );
-
-    border:1px solid
-    var(--border);
-
-    border-radius:24px;
-
-    padding:20px;
-
-    margin-bottom:15px;
-
-}
-
-.logo{
-
-    width:90px;
-
-    margin-bottom:15px;
-
-}
-
-.hero{
-
-    text-align:center;
-
-}
-
-.jogo{
-
-    font-size:42px;
-
-    font-weight:900;
-
-    margin-bottom:10px;
-
-}
-
-.tipo-jogo{
-
-    color:var(--gold);
-
-    font-size:22px;
-
-    font-weight:800;
-
-    margin-bottom:10px;
-
-}
-
-.data{
-
-    font-size:18px;
-
-    color:#c4d0e0;
-
-}
-
-.titulo{
-
-    font-size:22px;
-
-    font-weight:800;
-
-    margin-bottom:18px;
-
-}
-
-.alertas{
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(2,1fr);
-
-    gap:15px;
-
-}
-
-.alerta{
-
-    background:var(--card2);
-
-    border-radius:18px;
-
-    padding:20px;
-
-    text-align:center;
-
-}
-
-.alerta-num{
-
-    font-size:52px;
-
-    font-weight:900;
-
-}
-
-.vermelho{
-
-    color:#ef4444;
-
-}
-
-.amarelo{
-
-    color:#facc15;
-
-}
-
-.box{
-
-    background:var(--card2);
-
-    border-radius:14px;
-
-    padding:14px;
-
-    margin-bottom:10px;
-
-}
-
-.linha{
-
-    background:var(--card2);
-
-    border-radius:14px;
-
-    padding:14px;
-
-    margin-bottom:10px;
-
-    display:flex;
-
-    justify-content:space-between;
-
-}
-
-.nome-adv{
-
-    font-size:34px;
-
-    font-weight:900;
-
-    text-align:center;
-
-    margin-bottom:15px;
-
-}
-
-.resumo-adv{
-
-    text-align:center;
-
-    line-height:1.8;
-
-    font-size:18px;
-
-}
-
-.kpi-grid{
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(2,1fr);
-
-    gap:10px;
-
-    margin-top:15px;
-
-}
-
-.kpi-box{
-
-    background:var(--card2);
-
-    border-radius:14px;
-
-    padding:14px;
-
-    text-align:center;
-
-}
-
-.kpi-num{
-
-    font-size:26px;
-
-    font-weight:900;
-
-    color:var(--gold);
-
-}
-
-.risco{
-
-    background:var(--card2);
-
-    border-radius:12px;
-
-    padding:12px;
-
-    margin-bottom:10px;
-
-    display:flex;
-
-    justify-content:space-between;
-
-}
-
-.resultado-v{
-
-    border-left:5px solid
-    var(--green);
-
-}
-
-.resultado-d{
-
-    border-left:5px solid
-    var(--red);
-
-}
-
-.resultado-e{
-
-    border-left:5px solid
-    var(--yellow);
-
-}
-
-.voltar{
-
-    width:100%;
-
-    border:none;
-
-    border-radius:18px;
-
-    padding:18px;
-
-    background:
-    linear-gradient(
-        135deg,
-        #35589b,
-        #4a78d1
-    );
-
-    color:white;
-
-    font-size:18px;
-
-    font-weight:700;
-
-    cursor:pointer;
-
-}
-
-.footer{
-
-    text-align:center;
-
-    color:#9fb0c9;
-
-    margin-top:15px;
-
-}
-
-@media(max-width:800px){
-
-    .alertas{
-
-        grid-template-columns:1fr;
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Próximo Jogo • GD Rio de Mouro</title>
+  <style>
+    :root {
+      --bg-deep: #050b14;
+      --bg-grad: #0c192e;
+      --card: rgba(16, 30, 54, 0.88);
+      --card-inner: #0b1526;
+      --border: rgba(56, 89, 138, 0.45);
+      --gold: #facc15;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --yellow: #eab308;
+      --red: #ef4444;
+      --blue: #3b82f6;
     }
 
-    .kpi-grid{
-
-        grid-template-columns:1fr;
-
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-}
+    body {
+      background: radial-gradient(circle at top center, var(--bg-grad) 0%, var(--bg-deep) 75%);
+      color: var(--text);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      padding: 16px;
+      min-height: 100vh;
+    }
 
-</style>
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
 
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    }
+
+    /* TOPO HERO */
+    .hero {
+      text-align: center;
+      background: linear-gradient(145deg, #0d1b33 0%, #162e58 100%);
+      border-top: 3px solid var(--gold);
+    }
+
+    .logo {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5));
+    }
+
+    .badge-local {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #050b14;
+      background: var(--gold);
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .badge-local.fora {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .jogo {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+
+    .data {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.3);
+      font-size: 14px;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+
+    .titulo {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ALERTAS EQUIPA */
+    .alertas {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .alerta {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .alerta-num {
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .vermelho { color: var(--red); }
+    .amarelo { color: var(--yellow); }
+
+    .alerta-lbl {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+    }
+    /* ADVERSÁRIO & KPIS */
+    .nome-adv {
+      font-size: 26px;
+      font-weight: 900;
+      text-align: center;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .kpi-box {
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.5);
+      border-radius: 14px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .kpi-num {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--text);
+    }
+
+    .kpi-num.destaque { color: var(--gold); }
+
+    .kpi-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* LISTAS & BOXES */
+    .box {
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.5);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .box:last-child { margin-bottom: 0; }
+
+    .box-header {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .item-lista {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .item-lista:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .badge-sancao {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      white-space: nowrap;
+    }
+
+    .badge-amarelo {
+      font-size: 12px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(250, 204, 21, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+    }
+
+    .linha {
+      background: var(--card-inner);
+      border: 1px solid rgba(45, 67, 105, 0.5);
+      border-radius: 14px;
+      padding: 13px 16px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .linha:last-child { margin-bottom: 0; }
+    .linha span { color: var(--muted); font-weight: 600; }
+
+    .resultado-v { border-left: 5px solid var(--green); }
+    .resultado-d { border-left: 5px solid var(--red); }
+    .resultado-e { border-left: 5px solid var(--yellow); }
+
+    /* PRÓXIMA JORNADA */
+    .prox-box {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    /* BOTÃO VOLTAR */
+    .voltar {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 16px;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+    }
+
+    .voltar:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 14px;
+      padding-bottom: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .jogo { font-size: 26px; }
+    }
+  </style>
 </head>
-
 <body>
+  <div class="container">
 
-<div class="container">
-
-<!-- ===================================== -->
-<!-- PRÓXIMO JOGO -->
-<!-- ===================================== -->
-
-<div class="card hero">
-
-    <img
-        src="logo.png"
-        class="logo">
-
-    <div
-        id="jogo"
-        class="jogo">
-
-        A carregar...
-
+    <!-- PRÓXIMO JOGO -->
+    <div class="card hero">
+      <img src="logo.png" class="logo" alt="GD Rio de Mouro">
+      <div><span id="tipoJogo" class="badge-local">CASA</span></div>
+      <div id="jogo" class="jogo">A carregar...</div>
+      <div id="dataJogo" class="data">📅 -</div>
     </div>
 
-    <div
-        id="tipoJogo"
-        class="tipo-jogo">
-
-    </div>
-
-    <div
-        id="dataJogo"
-        class="data">
-
-    </div>
-
-</div>
-
-<!-- ===================================== -->
-<!-- SITUAÇÃO EQUIPA -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        🚨 Situação da Equipa
-
-    </div>
-
-    <div class="alertas">
-
+    <!-- SITUAÇÃO EQUIPA -->
+    <div class="card">
+      <div class="titulo">🚨 Situação da Equipa</div>
+      <div class="alertas">
         <div class="alerta">
-
-            <div
-                id="numCastigados"
-                class="alerta-num vermelho">
-
-                0
-
-            </div>
-
-            <div>
-
-                Castigados
-
-            </div>
-
+          <div id="numCastigados" class="alerta-num vermelho">0</div>
+          <div class="alerta-lbl">Castigados</div>
         </div>
-
         <div class="alerta">
-
-            <div
-                id="numRisco"
-                class="alerta-num amarelo">
-
-                0
-
-            </div>
-
-            <div>
-
-                Em Risco
-
-            </div>
-
+          <div id="numRisco" class="alerta-num amarelo">0</div>
+          <div class="alerta-lbl">Em Risco (4+ CA)</div>
         </div>
-
+      </div>
     </div>
 
-</div>
-
-      <!-- ===================================== -->
-<!-- ARBITRAGEM -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        👨‍⚖️ Arbitragem
-
+    <!-- ARBITRAGEM -->
+    <div class="card">
+      <div class="titulo">👨‍⚖️ Equipa de Arbitragem</div>
+      <div id="arbitragem"></div>
     </div>
 
-    <div id="arbitragem">
-
+    <!-- ANÁLISE ADVERSÁRIO -->
+    <div class="card">
+      <div class="titulo">⚔️ Análise do Adversário</div>
+      <div id="nomeAdversario" class="nome-adv">-</div>
+      <div id="resumoAdversario"></div>
     </div>
 
-</div>
-
-<!-- ===================================== -->
-<!-- ANÁLISE ADVERSÁRIO -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        ⚔️ Análise do Adversário
-
+    <!-- ÚLTIMOS RESULTADOS -->
+    <div class="card">
+      <div class="titulo">📅 Últimos Resultados do Adversário</div>
+      <div id="ultimosResultados"></div>
     </div>
 
-    <div
-        id="nomeAdversario"
-        class="nome-adv">
-
-        -
-
+    <!-- CASTIGADOS -->
+    <div class="card">
+      <div class="titulo">🚫 Boletim Disciplinar (Castigos)</div>
+      <div id="castigados"></div>
     </div>
 
-    <div
-        id="resumoAdversario">
-
+    <!-- JOGADORES EM RISCO -->
+    <div class="card">
+      <div class="titulo">🟨 Jogadores em Risco</div>
+      <div id="risco"></div>
     </div>
 
-</div>
-
-<!-- ===================================== -->
-<!-- ÚLTIMOS RESULTADOS -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        📅 Últimos Resultados
-
+    <!-- PRÓXIMA JORNADA -->
+    <div class="card">
+      <div class="titulo">⏭️ Jornada Seguinte</div>
+      <div id="proximaJornada"></div>
     </div>
 
-    <div
-        id="ultimosResultados">
-
-    </div>
-
-</div>
-
-<!-- ===================================== -->
-<!-- CASTIGADOS -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        🚫 Castigados
-
-    </div>
-
-    <div
-        id="castigados">
-
-    </div>
-
-</div>
-
-<!-- ===================================== -->
-<!-- JOGADORES EM RISCO -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        🟨 Jogadores em Risco
-
-    </div>
-
-    <div
-        id="risco">
-
-    </div>
-
-</div>
-
-<style>
-
-.kpi-grid{
-
-    display:grid;
-
-    grid-template-columns:
-    repeat(2,1fr);
-
-    gap:12px;
-
-}
-
-.kpi-box{
-
-    background:var(--card2);
-
-    border-radius:14px;
-
-    padding:15px;
-
-    text-align:center;
-
-}
-
-.kpi-num{
-
-    font-size:26px;
-
-    font-weight:900;
-
-    color:var(--gold);
-
-}
-
-.resultado-v{
-
-    border-left:
-    5px solid #22c55e;
-
-}
-
-.resultado-d{
-
-    border-left:
-    5px solid #ef4444;
-
-}
-
-.resultado-e{
-
-    border-left:
-    5px solid #facc15;
-
-}
-
-</style>
-
-      <!-- ===================================== -->
-<!-- PRÓXIMA JORNADA -->
-<!-- ===================================== -->
-
-<div class="card">
-
-    <div class="titulo">
-
-        ⏭️ Próxima Jornada
-
-    </div>
-
-    <div
-        id="proximaJornada"
-        class="ficha-adv">
-
-    </div>
-
-</div>
-
-<!-- ===================================== -->
-<!-- VOLTAR -->
-<!-- ===================================== -->
-
-<button
-    class="voltar"
-    onclick="
-        location.href='index.html'
-    ">
-
-    ⬅️ Voltar
-
-</button>
-
-<div
-    id="atualizacao"
-    class="footer">
-
-</div>
-
-</div>
-
-<script>
-
-async function carregar(){
-
-    const r = await fetch(
-        "dashboard_data.json?t="
-        + Date.now()
-    );
-
-    const d =
-    await r.json();
-
-    const s =
-    d.seniores || {};
-
-    const adv =
-    d.dashboard?.adversario || {};
-
-    /* ==========================
-       PRÓXIMO JOGO
-    ========================== */
-
-    const adversario =
-
-        s.proximo_adversario?.nome
-        || "-";
-
-    const local =
-
-        s.proximo_jogo?.casa
-        ?.toUpperCase()
-        .includes("RIO DE MOURO")
-
-        ? "CASA"
-
-        : "FORA";
-
-    document.getElementById(
-        "jogo"
-    ).innerHTML =
-
-    adversario;
-
-    document.getElementById(
-        "tipoJogo"
-    ).innerHTML =
-
-    local;
-
-    document.getElementById(
-        "dataJogo"
-    ).innerHTML =
-
-    `
-    ${s.proximo_jogo?.data || "-"}
-    •
-    ${s.proximo_jogo?.hora || "-"}
-    `;
-
-    /* ==========================
-       ALERTAS
-    ========================== */
-
-    document.getElementById(
-        "numCastigados"
-    ).innerText =
-
-    s.castigos?.ativos || 0;
-
-    document.getElementById(
-        "numRisco"
-    ).innerText =
-
-    (
-        s.cartoes?.risco || []
-    ).length;
-
-    /* ==========================
-       ADVERSÁRIO
-    ========================== */
-
-    document.getElementById(
-        "nomeAdversario"
-    ).innerText =
-
-    adv.nome || "-";
-
-    document.getElementById(
-        "resumoAdversario"
-    ).innerHTML =
-
-    `
-    <div class="kpi-grid">
-
-        <div class="kpi-box">
-
-            <div class="kpi-num">
-                ${adv.posicao || "-"}
+    <!-- VOLTAR -->
+    <button class="voltar" onclick="location.href='index.html'">⬅️ Voltar ao Menu Principal</button>
+    <div id="atualizacao" class="footer"></div>
+
+  </div>
+  <script>
+    async function carregar() {
+      try {
+        const r = await fetch("dashboard_data.json?t=" + Date.now());
+        const d = await r.json();
+
+        const s = d.seniores || {};
+        const adv = d.dashboard?.adversario || {};
+
+        /* ==========================
+           PRÓXIMO JOGO
+        ========================== */
+        const adversario = s.proximo_adversario?.nome || "-";
+        const ehCasa = s.proximo_jogo?.casa?.toUpperCase().includes("RIO DE MOURO");
+        const local = ehCasa ? "JOGO EM CASA" : "JOGO FORA";
+
+        document.getElementById("jogo").textContent = adversario;
+        const badgeLocal = document.getElementById("tipoJogo");
+        badgeLocal.textContent = local;
+        if (!ehCasa) badgeLocal.classList.add("fora");
+
+        const estadioTxt = s.proximo_jogo?.estadio ? ` • 📍 ${s.proximo_jogo.estadio}` : "";
+        document.getElementById("dataJogo").textContent =
+          `📅 ${s.proximo_jogo?.data || "-"}  •  🕒 ${s.proximo_jogo?.hora || "-"}${estadioTxt}`;
+
+        /* ==========================
+           ALERTAS
+        ========================== */
+        document.getElementById("numCastigados").textContent = s.castigos?.ativos || 0;
+        document.getElementById("numRisco").textContent = (s.cartoes?.risco || []).length;
+
+        /* ==========================
+           ADVERSÁRIO
+        ========================== */
+        document.getElementById("nomeAdversario").textContent = adv.nome || adversario;
+        document.getElementById("resumoAdversario").innerHTML = `
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="kpi-num destaque">${adv.posicao || "-"}º</div>
+              <div class="kpi-lbl">Posição</div>
             </div>
-
-            <div>Posição</div>
-
-        </div>
-
-        <div class="kpi-box">
-
-            <div class="kpi-num">
-                ${adv.pontos || "-"}
+            <div class="kpi-box">
+              <div class="kpi-num destaque">${adv.pontos || "-"}</div>
+              <div class="kpi-lbl">Pontos</div>
             </div>
-
-            <div>Pontos</div>
-
-        </div>
-
-        <div class="kpi-box">
-
-            <div class="kpi-num">
-                ${adv.vitorias || 0}
+            <div class="kpi-box">
+              <div class="kpi-num">${adv.dg || "-"}</div>
+              <div class="kpi-lbl">Dif. Golos</div>
             </div>
-
-            <div>Vitórias</div>
-
-        </div>
-
-        <div class="kpi-box">
-
-            <div class="kpi-num">
-                ${adv.empates || 0}
+            <div class="kpi-box">
+              <div class="kpi-num" style="color:var(--green)">${adv.vitorias ?? 0}</div>
+              <div class="kpi-lbl">Vitórias</div>
             </div>
-
-            <div>Empates</div>
-
-        </div>
-
-        <div class="kpi-box">
-
-            <div class="kpi-num">
-                ${adv.derrotas || 0}
+            <div class="kpi-box">
+              <div class="kpi-num" style="color:var(--yellow)">${adv.empates ?? 0}</div>
+              <div class="kpi-lbl">Empates</div>
             </div>
-
-            <div>Derrotas</div>
-
-        </div>
-
-        <div class="kpi-box">
-
-            <div class="kpi-num">
-                ${adv.dg || "-"}
+            <div class="kpi-box">
+              <div class="kpi-num" style="color:var(--red)">${adv.derrotas ?? 0}</div>
+              <div class="kpi-lbl">Derrotas</div>
             </div>
-
-            <div>DG</div>
-
-        </div>
-
-    </div>
-    `;
-
-    /* ==========================
-       RESULTADOS ADVERSÁRIO
-    ========================== */
-
-    let resultados = "";
-
-    (
-        adv.ultimos_resultados || []
-    ).forEach(j => {
-
-        let classe =
-        "resultado-e";
-
-        if(
-            j.estado === "V"
-        ) classe =
-        "resultado-v";
-
-        if(
-            j.estado === "D"
-        ) classe =
-        "resultado-d";
-
-        resultados += `
-
-        <div
-            class="box ${classe}">
-
-            ${j.texto}
-
-        </div>
-
+          </div>
         `;
 
-    });
-
-    document.getElementById(
-        "ultimosResultados"
-    ).innerHTML =
-    resultados;
-
-    /* ==========================
-       CASTIGADOS
-    ========================== */
-
-    let cast = `
-
-    <div class="box">
-
-        <strong>
-        Rio de Mouro
-        </strong>
-
-        <br><br>
-
-    `;
-
-    if(
-        (s.castigos?.lista || [])
-        .length === 0
-    ){
-
-        cast +=
-        "✅ Sem castigados";
-
-    }
-    else{
-
-        s.castigos.lista.forEach(x=>{
-
-            cast += `
-            🚫 ${x.nome}<br>
+        /* ==========================
+           RESULTADOS ADVERSÁRIO
+        ========================== */
+        let resultados = "";
+        const listaRes = adv.ultimos_resultados || [];
+        if (listaRes.length === 0) {
+          resultados = `<div class="box" style="color:var(--muted); text-align:center;">Sem resultados recentes registados.</div>`;
+        } else {
+          listaRes.forEach(j => {
+            let classe = "resultado-e";
+            if (j.estado === "V") classe = "resultado-v";
+            if (j.estado === "D") classe = "resultado-d";
+            resultados += `
+              <div class="box ${classe}" style="display:flex; justify-content:space-between; align-items:center;">
+                <strong>${j.texto}</strong>
+                <span style="font-size:12px; color:var(--muted);">${j.data || ""}</span>
+              </div>
             `;
+          });
+        }
+        document.getElementById("ultimosResultados").innerHTML = resultados;
 
+        /* ==========================
+           CASTIGADOS (RDM + ADVERSÁRIO DETALHADO)
+        ========================== */
+        let cast = `
+          <div class="box">
+            <div class="box-header">
+              <span>GD Rio de Mouro</span>
+              <span>${(s.castigos?.lista || []).length} baixa(s)</span>
+            </div>
+        `;
+
+        if ((s.castigos?.lista || []).length === 0) {
+          cast += `<div style="color:var(--green); font-weight:600;">✅ Sem jogadores castigados</div>`;
+        } else {
+          s.castigos.lista.forEach(x => {
+            const jFalta = x.jogos ? `${x.jogos} jogo(s)` : "Suspenso";
+            cast += `
+              <div class="item-lista">
+                <span>🚫 <strong>${x.nome}</strong></span>
+                <span class="badge-sancao">${jFalta}</span>
+              </div>
+            `;
+          });
+        }
+        cast += `</div>`;
+
+        const listaAdv = adv.indisponiveis || [];
+        const totalAdv = s.proximo_adversario?.castigados || listaAdv.length || 0;
+
+        cast += `
+          <div class="box">
+            <div class="box-header">
+              <span>${adv.nome || adversario}</span>
+              <span>${totalAdv} baixa(s)</span>
+            </div>
+        `;
+
+        if (listaAdv.length === 0 && totalAdv === 0) {
+          cast += `<div style="color:var(--muted);">Sem castigados registados neste mapa.</div>`;
+        } else if (listaAdv.length > 0) {
+          listaAdv.forEach(x => {
+            const detalhe = x.sancao || x.multa || "Suspenso";
+            cast += `
+              <div class="item-lista">
+                <span>⛔ <strong>${x.nome}</strong> <small style="color:var(--muted)">(${x.funcao || "J"})</small></span>
+                <span class="badge-sancao">${detalhe}</span>
+              </div>
+            `;
+          });
+        } else {
+          cast += `<div>🚫 ${totalAdv} castigado(s)</div>`;
+        }
+        cast += `</div>`;
+        document.getElementById("castigados").innerHTML = cast;
+
+        /* ==========================
+           RISCO
+        ========================== */
+        let risco = "";
+        const listaRisco = s.cartoes?.risco || [];
+        if (listaRisco.length === 0) {
+          risco = `<div class="box" style="color:var(--muted); text-align:center;">Nenhum jogador à bica (4+ amarelos).</div>`;
+        } else {
+          listaRisco.forEach(x => {
+            risco += `
+              <div class="linha">
+                <strong style="color:var(--text);">🟨 ${x.nome}</strong>
+                <span class="badge-amarelo">${x.cartoes} CA</span>
+              </div>
+            `;
+          });
+        }
+        document.getElementById("risco").innerHTML = risco;
+
+        /* ==========================
+           ARBITRAGEM
+        ========================== */
+        let arb = `
+          <div class="linha">
+            <span>Árbitro Principal</span>
+            <strong>${s.proximo_jogo?.arbitro || "A aguardar nomeação"}</strong>
+          </div>
+        `;
+        (s.proximo_jogo?.assistentes || []).forEach((a, i) => {
+          arb += `
+            <div class="linha">
+              <span>Árbitro Assistente ${i + 1}</span>
+              <strong>${a}</strong>
+            </div>
+          `;
         });
+        document.getElementById("arbitragem").innerHTML = arb;
 
+        /* ==========================
+           PRÓXIMA JORNADA
+        ========================== */
+        const prox = s.proxima_jornada || {};
+        const proxAdv = prox.casa?.toUpperCase().includes("RIO DE MOURO") ? prox.fora : prox.casa;
+        const proxLocal = prox.casa?.toUpperCase().includes("RIO DE MOURO") ? "CASA" : "FORA";
+
+        document.getElementById("proximaJornada").innerHTML = `
+          <div class="prox-box">
+            <span class="badge-local ${proxLocal === 'FORA' ? 'fora' : ''}">${proxLocal}</span>
+            <div class="nome-adv" style="margin-top:6px; margin-bottom:6px;">${proxAdv || "-"}</div>
+            <div style="color:var(--muted); font-size:14px; font-weight:600;">
+              📅 ${prox.data || "-"}  •  🕒 ${prox.hora || "-"}
+            </div>
+          </div>
+        `;
+
+        document.getElementById("atualizacao").textContent =
+          "GD Rio de Mouro • Atualizado em " + (d.ultima_atualizacao || "-");
+      } catch (err) {
+        console.error(err);
+      }
     }
 
-    cast += `
-    </div>
-
-    <div class="box">
-
-        <strong>
-        ${adv.nome || "Adversário"}
-        </strong>
-
-        <br><br>
-
-        🚫 ${
-            s.proximo_adversario?.castigados || 0
-        } castigados
-
-    </div>
-    `;
-
-    document.getElementById(
-        "castigados"
-    ).innerHTML =
-    cast;
-
-    /* ==========================
-       RISCO
-    ========================== */
-
-    let risco = "";
-
-    (
-        s.cartoes?.risco || []
-    ).forEach(x => {
-
-        risco += `
-
-        <div class="risco">
-
-            <span>
-                ${x.nome}
-            </span>
-
-            <strong>
-                ${x.cartoes}
-            </strong>
-
-        </div>
-
-        `;
-
-    });
-
-    document.getElementById(
-        "risco"
-    ).innerHTML =
-    risco;
-
-    /* ==========================
-       ARBITRAGEM
-    ========================== */
-
-    let arb = `
-
-    <div class="linha">
-
-        <span>
-
-            Árbitro
-
-        </span>
-
-        <strong>
-
-            ${
-                s.proximo_jogo?.arbitro || "-"
-            }
-
-        </strong>
-
-    </div>
-
-    `;
-
-    (
-        s.proximo_jogo?.assistentes || []
-    ).forEach(a => {
-
-        arb += `
-
-        <div class="linha">
-
-            <span>
-
-                Assistente
-
-            </span>
-
-            <strong>
-
-                ${a}
-
-            </strong>
-
-        </div>
-
-        `;
-
-    });
-
-    document.getElementById(
-        "arbitragem"
-    ).innerHTML =
-    arb;
-
-    /* ==========================
-       PRÓXIMA JORNADA
-    ========================== */
-
-    const prox =
-    s.proxima_jornada || {};
-
-    const proxAdv =
-
-        prox.casa
-        ?.toUpperCase()
-        .includes("RIO DE MOURO")
-
-        ? prox.fora
-
-        : prox.casa;
-
-    const proxLocal =
-
-        prox.casa
-        ?.toUpperCase()
-        .includes("RIO DE MOURO")
-
-        ? "CASA"
-
-        : "FORA";
-
-    document.getElementById(
-        "proximaJornada"
-    ).innerHTML =
-
-    `
-    <div class="nome-adv">
-
-        ${proxAdv || "-"}
-
-    </div>
-
-    <div class="data">
-
-        ${proxLocal}
-
-    </div>
-
-    <br>
-
-    <div>
-
-        ${prox.data || "-"}
-        •
-        ${prox.hora || "-"}
-
-    </div>
-    `;
-
-    /* ==========================
-       DATA
-    ========================== */
-
-    document.getElementById(
-        "atualizacao"
-    ).innerHTML =
-
-    "Atualizado: "
-    +
-    d.ultima_atualizacao;
-
-}
-
-carregar();
-
-</script>
-
+    carregar();
+  </script>
 </body>
-
 </html>
