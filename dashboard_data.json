@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "14-12-2026 15:28:38",
+  "ultima_atualizacao": "19-12-2026 01:07:48",
   "seniores": {
     "proximo_jogo": {
       "casa": "Rio de Mouro",
@@ -21,12 +21,16 @@
     },
     "proximo_adversario": {
       "nome": "Vila Verde",
-      "castigados": 0
+      "castigados": 1
     },
     "cartoes": {
-      "total": 44,
-      "jogadores": 18,
+      "total": 48,
+      "jogadores": 19,
       "ranking": [
+        {
+          "nome": "DANIEL CALDAS",
+          "cartoes": 5
+        },
         {
           "nome": "JOSE FURTADO",
           "cartoes": 5
@@ -38,10 +42,6 @@
         {
           "nome": "PEDRO PAULINO",
           "cartoes": 5
-        },
-        {
-          "nome": "DANIEL CALDAS",
-          "cartoes": 4
         },
         {
           "nome": "NUNO GOMES",
@@ -64,6 +64,14 @@
           "cartoes": 2
         },
         {
+          "nome": "JOAO RASCAO",
+          "cartoes": 2
+        },
+        {
+          "nome": "RAFAEL PRAZERES",
+          "cartoes": 2
+        },
+        {
           "nome": "RODRIGO DELGADO",
           "cartoes": 2
         },
@@ -77,10 +85,6 @@
         },
         {
           "nome": "GUILHERME MONTEIRO",
-          "cartoes": 2
-        },
-        {
-          "nome": "JOAO RASCAO",
           "cartoes": 2
         },
         {
@@ -102,6 +106,10 @@
       ],
       "risco": [
         {
+          "nome": "DANIEL CALDAS",
+          "cartoes": 5
+        },
+        {
           "nome": "JOSE FURTADO",
           "cartoes": 5
         },
@@ -114,18 +122,27 @@
           "cartoes": 5
         },
         {
-          "nome": "DANIEL CALDAS",
-          "cartoes": 4
-        },
-        {
           "nome": "NUNO GOMES",
           "cartoes": 4
         }
       ]
     },
     "castigos": {
-      "ativos": 0,
-      "lista": []
+      "ativos": 3,
+      "lista": [
+        {
+          "nome": "JOSE LUIS ANTUNES TAVARES FURTADO",
+          "jogos": 3
+        },
+        {
+          "nome": "SANA SAMBU",
+          "jogos": 2
+        },
+        {
+          "nome": "DANIEL MONTEIRO CALDAS",
+          "jogos": 1
+        }
+      ]
     },
     "multas": {
       "total": 0.0,
