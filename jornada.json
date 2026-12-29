@@ -1,36 +1,5 @@
 {
-    "jornada": 13,
-    "total_jogos": 6,
-    "jogos": [
-        {
-            "casa": "SRD Negrais",
-            "fora": "1º Dezembro C",
-            "hora": "15:30"
-        },
-        {
-            "casa": "Real SC B",
-            "fora": "Agualva",
-            "hora": "15:30"
-        },
-        {
-            "casa": "Vila Verde",
-            "fora": "Mem Martins SC",
-            "hora": "15:30"
-        },
-        {
-            "casa": "CD Belas",
-            "fora": "FC Despertar",
-            "hora": "15:30"
-        },
-        {
-            "casa": "União dos Santos",
-            "fora": "Arsenal 72",
-            "hora": "15:30"
-        },
-        {
-            "casa": "RD Algueirão",
-            "fora": "Sintrense B",
-            "hora": "15:30"
-        }
-    ]
+    "jornada": null,
+    "total_jogos": 0,
+    "jogos": []
 }

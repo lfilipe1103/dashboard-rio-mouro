@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "22-12-2026 15:36:39",
+  "ultima_atualizacao": "29-12-2026 16:40:21",
   "seniores": {
     "proximo_jogo": {
       "casa": "Real SC B",
@@ -128,15 +128,11 @@
       ]
     },
     "castigos": {
-      "ativos": 2,
+      "ativos": 1,
       "lista": [
         {
           "nome": "JOSE LUIS ANTUNES TAVARES FURTADO",
           "jogos": 3
-        },
-        {
-          "nome": "DANIEL MONTEIRO CALDAS",
-          "jogos": 1
         }
       ]
     },
@@ -471,7 +467,53 @@
       "slug": "real-sc",
       "id": "255290",
       "url": "https://www.zerozero.pt/equipa/real-sc/255290/jogos",
-      "ultimos_resultados": [],
+      "ultimos_resultados": [
+        {
+          "estado": "V",
+          "data": "2026-12-20",
+          "hora": "18:15",
+          "local": "(F)",
+          "adversario": "1º Dezembro C",
+          "resultado": "0-2",
+          "texto": "1º Dezembro C 0-2 Real SC B"
+        },
+        {
+          "estado": "D",
+          "data": "2026-12-13",
+          "hora": "18:30",
+          "local": "(C)",
+          "adversario": "SRD Negrais",
+          "resultado": "1-2",
+          "texto": "Real SC B 1-2 SRD Negrais"
+        },
+        {
+          "estado": "V",
+          "data": "2026-12-06",
+          "hora": "15:00",
+          "local": "(F)",
+          "adversario": "CD Belas",
+          "resultado": "0-3",
+          "texto": "CD Belas 0-3 Real SC B"
+        },
+        {
+          "estado": "V",
+          "data": "2026-11-29",
+          "hora": "15:00",
+          "local": "(C)",
+          "adversario": "Sintrense B",
+          "resultado": "5-0",
+          "texto": "Real SC B 5-0 Sintrense B"
+        },
+        {
+          "estado": "V",
+          "data": "2026-11-08",
+          "hora": "15:00",
+          "local": "(C)",
+          "adversario": "Vila Verde",
+          "resultado": "6-0",
+          "texto": "Real SC B 6-0 Vila Verde"
+        }
+      ],
       "indisponiveis": []
     }
   },
